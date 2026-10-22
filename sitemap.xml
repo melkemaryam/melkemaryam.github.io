@@ -40,6 +40,11 @@
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://hannahmclaus.com/blog/graduate-applications.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
   <!--
   <url>
     <loc>https://hannahmclaus.com/blog/2026-01-my-post.html</loc>
