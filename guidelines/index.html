@@ -1,0 +1,850 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Global impact, for whom? Guidelines for socio-technical NLP practice</title>
+<meta name="description" content="Guidelines for addressing epistemic injustice across the language technology research process. Hannah M. Claus, University of Cambridge.">
+<meta property="og:title" content="Global impact, for whom?">
+<meta property="og:description" content="Guidelines for socio-technical NLP practice: 35 cards across the research process.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&amp;family=Inter:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F0EEDB;font-family:Inter,-apple-system,'Segoe UI',sans-serif;color:#1D2116}
+a{color:#4B6B23}a:hover{color:#1D2116}
+.mono{font-family:'Space Mono',monospace;text-transform:uppercase;letter-spacing:.08em}
+.pick{display:flex;align-items:center;gap:14px;width:100%;min-height:48px;padding:10px 16px;border:1px solid #CBC79E;border-radius:4px;font:500 16px/1.3 Inter,sans-serif;text-align:left;cursor:pointer;box-sizing:border-box}
+.pick:hover{border-color:#4B6B23}
+.lab{font-family:'Space Mono',monospace;text-transform:uppercase;letter-spacing:.08em;font-size:12px;color:#4B6B23;margin:0 0 8px}
+.later{display:flex;gap:12px;font-size:15px;line-height:1.5;color:#454B30}
+.later b{flex:0 0 104px;font-family:'Space Mono',monospace;font-weight:400;text-transform:uppercase;letter-spacing:.04em;font-size:11px;line-height:22px;color:#4B6B23}
+.g{transition:opacity .7s ease,transform .7s cubic-bezier(.3,1.5,.5,1);transform-box:fill-box;transform-origin:50% 100%}
+.nav{font-family:'Space Mono',monospace;text-transform:uppercase;letter-spacing:.05em;font-size:13px;min-height:44px;padding:0 18px;border-radius:4px;border:2px solid #1D2116;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;box-sizing:border-box}
+.inp{width:100%;box-sizing:border-box;font:400 15px/1.45 Inter,sans-serif;color:#1D2116;background:#FFFEF6;border:1px solid #CBC79E;border-radius:4px;padding:10px 12px}
+.inp:focus{outline:2px solid #4B6B23;outline-offset:1px}
+</style>
+<style>.page{box-sizing:border-box;width:100%;padding:40px 32px 72px;display:flex;flex-direction:column;align-items:center}
+.wrap{width:100%;max-width:1180px;display:flex;flex-direction:column;gap:40px}
+.back{margin:0;font-family:'Space Mono',monospace;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.back a{text-decoration:none}
+.main{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start}
+#nav{flex:1 1 260px;min-width:0;max-width:290px;display:flex;flex-direction:column;gap:20px}
+.grp{display:flex;flex-direction:column;gap:6px}
+.pick.more{background:transparent!important;color:#4B6B23;border-style:dashed!important;justify-content:center;font-size:14px}
+.pick.add{background:transparent;color:#4B6B23;border:1px dashed #4B6B23}
+.box{display:flex;flex-direction:column;gap:10px;padding:14px;border:1px solid #CBC79E;border-radius:4px;background:#F6F4E4}
+.fld{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:500}
+.fld.b{font-weight:600}
+.opt{font-weight:400;color:#4F5B26}
+.nav.dark{background:#1D2116;color:#F0EEDB}
+.nav.green{background:#4B6B23;color:#F6F4E4;border-color:#4B6B23}
+.nav.ghost{background:transparent;color:#1D2116;border:1px solid #454B30}
+.nav.ghost.warn{color:#7A3307;border-color:#CBC79E}
+.nav.lime{background:#9CB255;color:#1D2116;border-color:#9CB255}
+.nav.outline{background:transparent;color:#4B6B23;border:2px solid #4B6B23}
+#card{flex:999 1 440px;min-width:0;background:#F6F4E4;border:1px solid #CBC79E;border-radius:4px;padding:32px;display:flex;flex-direction:column;gap:28px;box-sizing:border-box}
+.small{margin:0;font-size:12px;color:#4F5B26}
+.banner{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:14px 16px;border-radius:4px;background:#E1DEC0;border:1px solid #CBC79E}
+.banner p{margin:0;flex:1 1 240px;font-size:15px;line-height:1.5}
+.banner b{font-weight:600}
+.editf{display:flex;flex-direction:column;gap:14px}
+.inp.ttl{font-family:Fraunces,serif;font-size:22px;font-weight:600}
+.two{display:flex;flex-wrap:wrap;gap:14px}.two .fld{flex:1 1 220px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.head{display:flex;flex-direction:column;gap:14px}
+.head h2{margin:0;font-family:Fraunces,serif;font-weight:600;font-size:34px;line-height:1.12}
+.why{margin:0;font-size:18px;line-height:1.55;color:#454B30}
+.today{background:#1D2116;border-radius:4px;padding:26px 28px;display:flex;flex-direction:column;gap:10px}
+.todayt{margin:0;font-family:Fraunces,serif;font-weight:500;font-size:22px;line-height:1.35;color:#F0EEDB}
+.lock{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:8px;padding:12px 16px;border-radius:4px;border:1px dashed #9CB255;color:#E1DEC0;font-size:15px;line-height:1.45}
+.lock span{flex:1 1 220px}.lock b{color:#F0EEDB}
+.done{display:flex;align-items:center;gap:14px;min-height:48px;margin-top:8px;padding:10px 16px;border-radius:4px;border:1px solid;cursor:pointer;font-size:16px;font-weight:500}
+.cols{display:flex;flex-wrap:wrap;gap:28px}
+.c1{flex:1 1 280px;min-width:0}
+.c2{flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:10px}
+.q{margin:0;font-family:Fraunces,serif;font-style:italic;font-size:19px;line-height:1.45}
+.later{cursor:pointer}
+.hint{margin:0;font-size:13px;line-height:1.5;color:#4F5B26}
+.alt{display:flex;flex-direction:column;gap:12px;padding:16px 18px;border-radius:4px;border:1px solid #CBC79E}
+.altrow{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.altrow p{margin:0;flex:1 1 240px;font-size:15px;line-height:1.5;color:#454B30}
+.altdone{display:flex;flex-direction:column;gap:8px;padding:12px 14px;border-radius:4px}
+.altdone label{display:flex;align-items:flex-start;gap:12px;cursor:pointer;font-size:15px;line-height:1.5}
+.altdone label b{font-weight:600}
+.altdone p{margin:0 0 0 32px;font-size:13px;color:#4F5B26}
+.altform{display:flex;flex-direction:column;gap:10px}
+.foot{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;border-top:1px dashed #CBC79E;padding-top:18px}
+.foot.custom{gap:10px;justify-content:flex-start}
+.meta{margin:0;font-size:13px;line-height:1.5;color:#4F5B26;flex:1 1 280px;min-width:0}
+.meta b{font-weight:600}
+.tags{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:6px}
+.chip{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10px}
+.refs{font-size:13px;line-height:1.5;color:#454B30}
+.refs summary{cursor:pointer;min-height:32px;display:flex;align-items:center;font-size:11px;color:#4B6B23}
+.refs ol{margin:6px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+aside{flex:1 1 300px;min-width:0;max-width:350px;display:flex;flex-direction:column;gap:16px}
+.status{display:flex;flex-direction:column;gap:6px}
+.tended{margin:0;font-family:Fraunces,serif;font-weight:600;font-size:26px;line-height:1.2}
+.wilt{margin:0;font-size:14px;font-weight:600;color:#7A3307}
+.nudge{margin:0;font-size:14px;line-height:1.5;color:#454B30}
+.mfig{margin:0;background:#F6F4E4;border:1px solid #CBC79E;border-radius:4px;padding:14px 14px 12px;display:flex;flex-direction:column;gap:8px}
+.mfig svg{width:100%;height:auto;display:block}
+.mcap{margin:0;font-size:14px;font-weight:500}
+.prof{background:#1D2116;border-radius:4px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.pname{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.pname h3{margin:0;font-family:Fraunces,serif;font-weight:600;font-size:30px;line-height:1.1;color:#F0EEDB}
+.pname span{font-size:11px;color:#C6C6A6}
+.ptext{margin:0;font-size:15px;line-height:1.55;color:#E1DEC0}
+.pstrong{margin:0;font-size:14px;line-height:1.5;color:#C6C6A6}.pstrong b{color:#F0EEDB;font-weight:600}
+.pdet{color:#C6C6A6;font-size:13px;line-height:1.5}
+.pdet summary{cursor:pointer;min-height:32px;display:flex;align-items:center}
+.pdet p{margin:8px 0}.pdet ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px}.pdet li b{color:#F0EEDB;font-weight:600}
+.fbs{display:flex;flex-wrap:wrap;gap:28px;padding:28px 32px;border:1px solid #CBC79E;border-radius:4px;background:#F6F4E4}
+@media (max-width:720px){
+ .page{padding:24px 16px 56px}
+ #nav,aside{max-width:none;flex-basis:100%}
+ #card{padding:22px 18px}
+ .head h2{font-size:28px}
+ header h1{font-size:38px!important}
+ .later{flex-wrap:wrap}.later b{flex-basis:auto}
+ .fbs{padding:22px 18px}
+}
+</style>
+</head>
+<body>
+<div class="page"><div class="wrap">
+<p class="back"><a href="/">← hannahmclaus.com</a></p>
+<header style="display: flex; flex-direction: column; gap: 14px; max-width: 820px">
+<p class="mono" style="margin: 0; font-size: 13px; color: #4B6B23; display: flex; align-items: center; gap: 12px"><span style="display: inline-block; width: 28px; height: 1px; background: #4B6B23"></span>Guidelines for socio-technical NLP practice</p>
+<h1 style="margin: 0; font-family: Fraunces, 'Iowan Old Style', serif; font-weight: 600; font-size: 50px; line-height: 1.1; color: #1D2116">Global impact, <em style="font-style: normal; color: #4B6B23">for whom?</em></h1>
+<p style="margin: 0; font-family: Fraunces, serif; font-style: italic; font-size: 21px; line-height: 1.4; color: #1D2116">Addressing epistemic injustice across the language technology research process</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #454B30">Language technologies serve only a small share of the world's roughly 7,000 languages, and the ways they are built can reproduce the inequalities they set out to address. These guidelines turn that critique into practice. They are organised by research activity: each card describes a problem, poses a question for reflection, and proposes steps at three levels of commitment, from the individual researcher to the project and the wider field.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4F5B26">The guidelines are not a checklist. Practices need to be sustained over time, and readers are invited to contest, adapt and extend them.</p>
+</header>
+<div class="main">
+<nav id="nav" aria-label="What are you working on?"></nav>
+<article id="card" aria-live="polite"></article>
+<aside aria-label="Your meadow">
+<div id="status" class="status"></div>
+<figure class="mfig">
+<svg viewBox="0 0 320 280" role="img" id="meadow" aria-label="" style="width: 100%; height: auto; display: block">
+<g class="g" id="m23" style="opacity:0;transform:scale(.3)" fill="none" stroke-width="5"><path d="M60 170A100 100 0 0 1 260 170" stroke="#9CB255"></path><path d="M71 170A89 89 0 0 1 249 170" stroke="#CBC79E"></path><path d="M82 170A78 78 0 0 1 238 170" stroke="#6B7A34"></path></g>
+<g class="g" id="m13" style="opacity:0;transform:scale(.3)"><circle cx="52" cy="52" r="18" fill="#F6F4E4" stroke="#9CB255" stroke-width="2"></circle></g>
+<g class="g" id="m14" style="opacity:0;transform:scale(.3)" fill="#E1DEC0"><circle cx="212" cy="54" r="12"></circle><circle cx="226" cy="46" r="16"></circle><circle cx="242" cy="54" r="12"></circle></g>
+<g class="g" id="m18" style="opacity:0;transform:scale(.3)"><path d="M96 92q6-8 12 0q6-8 12 0" stroke="#1D2116" stroke-width="2" fill="none" stroke-linecap="round"></path></g>
+<g class="g" id="m19" style="opacity:0;transform:scale(.3)"><path d="M30 240V196" stroke="#454B30" stroke-width="4"></path><circle cx="30" cy="184" r="18" fill="#4B6B23"></circle><circle cx="17" cy="196" r="12" fill="#4B6B23"></circle><circle cx="43" cy="196" r="12" fill="#4B6B23"></circle></g>
+<path d="M0 250Q80 228 160 240T320 234V280H0Z" fill="#E1DEC0"></path>
+<g class="g" id="m9" style="opacity:0;transform:scale(.3)"><path d="M272 236V204" stroke="#454B30" stroke-width="4"></path><circle cx="272" cy="198" r="14" fill="#9CB255"></circle></g>
+<g class="g" id="m10" style="opacity:0;transform:scale(.3)" fill="#6B7A34"><circle cx="262" cy="186" r="20"></circle><circle cx="282" cy="182" r="18"></circle><circle cx="272" cy="166" r="18"></circle></g>
+<g class="g" id="m15" style="opacity:0;transform:scale(.3)" fill="#6B7A34"><circle cx="300" cy="232" r="14"></circle><circle cx="314" cy="228" r="12"></circle></g>
+<g class="g" id="m6" style="opacity:0;transform:scale(.3)" fill="#6B7A34"><circle cx="34" cy="244" r="14"></circle><circle cx="50" cy="240" r="16"></circle><circle cx="64" cy="246" r="12"></circle></g>
+<g class="g" id="m7" style="opacity:0;transform:scale(.3)"><ellipse cx="160" cy="256" rx="48" ry="11" fill="#8FA89B"></ellipse></g>
+<g class="g" id="m20" style="opacity:0;transform:scale(.3)" fill="#F6F4E4"><ellipse cx="150" cy="256" rx="6" ry="2.5"></ellipse><path d="M155 256l6-3v6z"></path></g>
+<g class="g" id="m8" style="opacity:0;transform:scale(.3)" stroke="#4F5B26" stroke-width="2" stroke-linecap="round"><path d="M110 254V228M116 254V232M206 254V226M212 254V232"></path><ellipse cx="110" cy="226" rx="2.5" ry="5" fill="#454B30" stroke="none"></ellipse><ellipse cx="206" cy="224" rx="2.5" ry="5" fill="#454B30" stroke="none"></ellipse></g>
+<g class="g" id="m12" style="opacity:0;transform:scale(.3)" fill="#CBC79E"><ellipse cx="226" cy="252" rx="10" ry="6"></ellipse><ellipse cx="240" cy="254" rx="6" ry="4"></ellipse></g>
+<g class="g" id="m1" style="opacity:0;transform:scale(.3)"><path d="M14 262l4-14 4 14M28 262l3-11 3 11M80 260l4-13 4 13" stroke="#4B6B23" stroke-width="2" fill="none" stroke-linecap="round"></path></g>
+<g class="g" id="m2" style="opacity:0;transform:scale(.3)"><path d="M244 266l4-14 4 14M258 264l3-11 3 11M296 262l4-13 4 13" stroke="#4B6B23" stroke-width="2" fill="none" stroke-linecap="round"></path></g>
+<g class="g" id="m3" style="opacity:0;transform:scale(.3)"><path d="M78 252V230" stroke="#4B6B23" stroke-width="2"></path><circle cx="78" cy="226" r="5" fill="#F6F4E4" stroke="#4B6B23" stroke-width="1.5"></circle></g>
+<g class="g" id="m4" style="opacity:0;transform:scale(.3)"><path d="M94 250V234" stroke="#4B6B23" stroke-width="2"></path><circle cx="94" cy="230" r="5" fill="#F6F4E4" stroke="#4B6B23" stroke-width="1.5"></circle></g>
+<g class="g" id="m5" style="opacity:0;transform:scale(.3)"><path d="M234 246V222" stroke="#4B6B23" stroke-width="2"></path><circle cx="234" cy="218" r="5" fill="#F6F4E4" stroke="#4B6B23" stroke-width="1.5"></circle></g>
+<g class="g" id="m11" style="opacity:0;transform:scale(.3)"><rect x="128" y="236" width="4" height="8" fill="#F6F4E4"></rect><path d="M124 237q6-9 12 0z" fill="#4B6B23"></path><rect x="140" y="238" width="3" height="6" fill="#F6F4E4"></rect><path d="M137 239q5-7 9 0z" fill="#6B7A34"></path></g>
+<g class="g" id="m21" style="opacity:0;transform:scale(.3)" stroke="#4B6B23" stroke-width="1.5"><path d="M182 244V230M196 246V234M60 258V246"></path><circle cx="182" cy="228" r="3.5" fill="#F6F4E4"></circle><circle cx="196" cy="232" r="3.5" fill="#F6F4E4"></circle><circle cx="60" cy="244" r="3.5" fill="#F6F4E4"></circle></g>
+<g class="g" id="m22" style="opacity:0;transform:scale(.3)"><path d="M276 262h14" stroke="#4F5B26" stroke-width="3" stroke-linecap="round"></path><circle cx="284" cy="256" r="5" fill="none" stroke="#454B30" stroke-width="2"></circle></g>
+<g class="g" id="m16" style="opacity:0;transform:scale(.3)" fill="#9CB255" stroke="#1D2116" stroke-width=".6"><ellipse cx="116" cy="190" rx="4" ry="6" transform="rotate(-30 116 190)"></ellipse><ellipse cx="124" cy="190" rx="4" ry="6" transform="rotate(30 124 190)"></ellipse><ellipse cx="146" cy="204" rx="3" ry="5" transform="rotate(-30 146 204)"></ellipse><ellipse cx="152" cy="204" rx="3" ry="5" transform="rotate(30 152 204)"></ellipse></g>
+<g class="g" id="m17" style="opacity:0;transform:scale(.3)"><circle cx="186" cy="196" r="3" fill="#F6F4E4" stroke="#1D2116" stroke-width=".6"></circle><circle cx="192" cy="195" r="3" fill="#F6F4E4" stroke="#1D2116" stroke-width=".6"></circle><ellipse cx="189" cy="202" rx="6" ry="4" fill="#E1DEC0" stroke="#1D2116" stroke-width=".8"></ellipse><path d="M187 198.5v7M191 198.5v7" stroke="#1D2116" stroke-width="1"></path></g>
+<g class="g" id="c1" style="opacity:0;transform:scale(.3)"><path d="M44 270V250" stroke="#4B6B23" stroke-width="2"></path><circle cx="44" cy="246" r="6" fill="#9CB255" stroke="#1D2116" stroke-width="1.2"></circle><circle cx="44" cy="246" r="2" fill="#1D2116"></circle></g>
+<g class="g" id="c2" style="opacity:0;transform:scale(.3)"><path d="M124 272V254" stroke="#4B6B23" stroke-width="2"></path><circle cx="124" cy="250" r="6" fill="#9CB255" stroke="#1D2116" stroke-width="1.2"></circle><circle cx="124" cy="250" r="2" fill="#1D2116"></circle></g>
+<g class="g" id="c3" style="opacity:0;transform:scale(.3)"><path d="M176 274V258" stroke="#4B6B23" stroke-width="2"></path><circle cx="176" cy="254" r="6" fill="#9CB255" stroke="#1D2116" stroke-width="1.2"></circle><circle cx="176" cy="254" r="2" fill="#1D2116"></circle></g>
+<g class="g" id="c4" style="opacity:0;transform:scale(.3)"><path d="M218 272V252" stroke="#4B6B23" stroke-width="2"></path><circle cx="218" cy="248" r="6" fill="#9CB255" stroke="#1D2116" stroke-width="1.2"></circle><circle cx="218" cy="248" r="2" fill="#1D2116"></circle></g>
+<g class="g" id="c5" style="opacity:0;transform:scale(.3)"><path d="M262 274V256" stroke="#4B6B23" stroke-width="2"></path><circle cx="262" cy="252" r="6" fill="#9CB255" stroke="#1D2116" stroke-width="1.2"></circle><circle cx="262" cy="252" r="2" fill="#1D2116"></circle></g>
+<g class="g" id="c6" style="opacity:0;transform:scale(.3)"><path d="M304 272V250" stroke="#4B6B23" stroke-width="2"></path><circle cx="304" cy="246" r="6" fill="#9CB255" stroke="#1D2116" stroke-width="1.2"></circle><circle cx="304" cy="246" r="2" fill="#1D2116"></circle></g>
+</svg>
+<p id="mcap" class="mcap"></p>
+<button type="button" id="preview" class="nav" style="background:transparent;color:#4B6B23;border:1px solid #CBC79E;font-size:11px;min-height:40px"></button>
+</figure>
+<section id="profile" class="prof" aria-live="polite"></section>
+<button type="button" id="reset" class="nav" style="background:transparent;color:#4F5B26;border:1px solid #CBC79E;align-self:flex-start">Reset</button>
+</aside>
+</div>
+<section aria-labelledby="about-h" style="display: flex; flex-direction: column; gap: 22px; padding-top: 8px; border-top: 1px solid #CBC79E">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<p class="lab" style="margin: 0">About</p>
+<h2 id="about-h" style="margin: 0; font-family: Fraunces, serif; font-weight: 600; font-size: 30px; line-height: 1.2">About these guidelines</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px 32px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 class="lab" style="margin: 0">How they were developed</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #454B30">The 35 cards follow the stages of a language technology project, from framing a question to maintaining a tool, and the roles researchers hold in the field. They draw on the principles and stages of the COACT roadmap, on epistemic injustice theory (Fricker, Dotson, Berenstain, Hookway) and on the literature cited on each card.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 class="lab" style="margin: 0">Evidence behind each card</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #454B30">Each example is labelled by the kind of evidence it rests on. Examples come from published work wherever possible; where no well-documented public case exists, the example is marked as illustrative.</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 14px; line-height: 1.5; color: #454B30">
+<li><span class="mono" style="display: inline-block; padding: 2px 8px; margin-right: 8px; border-radius: 999px; background: #9CB255; color: #1D2116; font-size: 10px">Empirical study</span>peer-reviewed measurement or survey</li>
+<li><span class="mono" style="display: inline-block; padding: 2px 8px; margin-right: 8px; border-radius: 999px; background: #D9E3B5; color: #1D2116; font-size: 10px">Documented case</span>reported project, event or investigation</li>
+<li><span class="mono" style="display: inline-block; padding: 2px 8px; margin-right: 8px; border-radius: 999px; background: #E1DEC0; color: #1D2116; font-size: 10px">Policy document</span>law, regulation or ethics policy</li>
+<li><span class="mono" style="display: inline-block; padding: 2px 8px; margin-right: 8px; border-radius: 999px; border: 1px solid #CBC79E; color: #1D2116; font-size: 10px">Illustrative</span>constructed example of a common situation</li>
+</ul>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 class="lab" style="margin: 0">Analysis</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #454B30">Each card names a mechanism (extraction, imposition or dependency) and the form of epistemic injustice it produces. Two cards address harms that go beyond epistemic injustice: environmental cost and surveillance. Each card is also tagged with the dimension of the <a href="https://arxiv.org/abs/2602.12018" target="_blank" rel="noopener noreferrer">EQUATE Language AI Readiness Index</a> its practice affects, or marked as not measured by it: the index shows whether language AI is feasible, not whether speakers want it.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 class="lab" style="margin: 0">Relation to COACT</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #454B30">COACT sets out a participatory roadmap for language AI projects. These guidelines work at the level of individual research practice, and connect each practice to the forms of epistemic injustice it addresses.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 class="lab" style="margin: 0">Privacy</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #454B30">Ticks, alternatives and added practices are stored only in your browser. Nothing is collected or tracked. Emails to the author are sent only if you choose to send them.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 class="lab" style="margin: 0">Language</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #454B30">The guidelines are currently available only in English, which limits who can use them. Translations are welcome: please contact the author.</p>
+</div>
+</div>
+<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #4F5B26; padding: 14px 18px; border-radius: 4px; background: #E1DEC0">Version 0.1 (draft), November 2026 · Hannah M. Claus, Language Technology Lab, University of Cambridge · Cite as: Claus, H. M. (2026). <i>Global impact, for whom? Guidelines for socio-technical NLP practice</i>. Version 0.1. · Licence: CC BY 4.0 (proposed)</p>
+</section>
+<section class="fbs">
+<div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:8px">
+<p class="lab" style="margin:0">Feedback</p>
+<h2 style="margin:0;font-family:Fraunces,serif;font-weight:600;font-size:26px;line-height:1.2">Were these guidelines useful?</h2>
+<p style="margin:0;font-size:15px;line-height:1.55;color:#454B30">Selecting an option opens a pre-filled email to the author. Nothing is sent until you send it.</p>
+</div>
+<div style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:10px">
+<label class="fld">Comments <span class="opt">(optional)</span><input id="fb" class="inp" type="text" placeholder="A sentence is enough"></label>
+<div style="display:flex;flex-wrap:wrap;gap:8px">
+<a class="nav" href="#" data-fb="fbYes" style="background:#1D2116;color:#F0EEDB;flex:1 1 120px">Useful</a>
+<a class="nav" href="#" data-fb="fbSome" style="background:transparent;color:#1D2116;flex:1 1 120px">Somewhat</a>
+<a class="nav" href="#" data-fb="fbNo" style="background:transparent;color:#1D2116;flex:1 1 120px">Not really</a>
+</div>
+</div>
+</section>
+</div></div>
+<script>
+/* ---------- runtime shim ---------- */
+var TYPING = false;
+var HN = [];
+function h(fn) { HN.push(fn); return HN.length - 1; }
+window.__h = function (i, e) { HN[i](e); };
+window.__in = function (i, e) { TYPING = true; try { HN[i](e); } finally { TYPING = false; } };
+function esc(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+function get(o, path) { return path.split(".").reduce(function (a, k) { return a == null ? a : a[k]; }, o); }
+window.__mail = function (path) { return get(APP.renderVals(), path) || "#"; };
+
+class DCLogic {
+  constructor(props) { this.props = props || {}; this.state = {}; }
+  setState(patch) { Object.assign(this.state, patch); if (!TYPING) scheduleRender(); }
+}
+
+
+class Component extends DCLogic {
+constructor(props) {
+super(props);
+this.state = { sel: 0, selC: null, edit: null, done: {}, notes: {}, custom: [], offset: 0, addOpen: false, draftTitle: "", draftText: "", noteOpenFor: null, draftNote: "", planted: null, fbText: "" };
+}
+componentDidMount() {
+try {
+const s = window.localStorage.getItem("ei-cards-v2");
+if (s) {
+const d = JSON.parse(s) || {};
+this.setState({ done: d.done || {}, notes: d.notes || {}, custom: d.custom || [] });
+} else {
+const old = JSON.parse(window.localStorage.getItem("ei-cards-done") || "{}") || {};
+const done = {};
+Object.keys(old).forEach((k) => { const l = Number(old[k]) || 0; if (l > 0) done[k] = { l, t: Date.now() }; });
+this.setState({ done });
+}
+} catch (e) {}
+}
+persist(patch) {
+const next = Object.assign({ done: this.state.done, notes: this.state.notes, custom: this.state.custom }, patch);
+this.setState(patch);
+try { window.localStorage.setItem("ei-cards-v2", JSON.stringify({ done: next.done, notes: next.notes, custom: next.custom })); } catch (e) {}
+}
+stage(n, steps) {
+let label = steps[0][1];
+steps.forEach((s) => { if (n >= s[0]) label = s[1]; });
+return label;
+}
+mail(subject, body) {
+const to = this.props.contactEmail ?? "hmc78@cam.ac.uk";
+return "mailto:" + to + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+}
+data() {
+const c = (id, part, activity, title, why, q, today, next, others, mech, inj, field) => ({ id, part, activity, title, why, q, today, next, others, mech, inj, field });
+return [
+c("00", 1, "Starting a project", "Who asked for this?", "If the question comes from a leaderboard rather than from speakers of the language, the project can succeed on paper and still miss what those speakers need.", "Would the speakers you work with describe the problem the way your introduction does?", "Write one paragraph on who this work is for, and who asked for it, before you write the method.", "Talk to community organisations before you fix the research question.", "Make room in proposals for research questions set by speakers and community organisations.", "Imposition", "Participatory injustice", "The Kanyen'kéha (Mohawk) verb conjugator Kawennón:nis began when the director of the Onkwawenna Kentyohkwa immersion school proposed it, because his students struggled most with verbs."),
+c("", 1, "Checking what already exists", "Has someone already built this?", "New projects often rebuild datasets and tools that speakers, local researchers or community organisations have already made, and then get the credit for them. The existing work goes uncited and unsupported.", "Who has already worked on this language, and did you find their work before you started?", "Search archives, community websites and local universities for existing tools and data before you plan anything new.", "Build on or contribute to existing community projects, and cite them as prior work.", "Fund and maintain shared tools that other languages can reuse, instead of one-off systems.", "Imposition", "Contributory injustice", "After educators of other Indigenous languages saw the Kanyen'kéha verb conjugator, Canada's National Research Council released WordWeaver as open source so they could build conjugators for their own languages."),
+c("", 1, "Deciding whether to build", "What if the answer is no?", "Research plans assume something will be built. But speakers may not want a tool, may want something different, or may not want outsiders handling their language at all. Stopping is a legitimate result.", "Would you be able to stop the project if your partners said no?", "Write down, before you start, what would make you stop or change the project.", "Make the decision to build a joint one, and agree how disagreements will be settled.", "Count a well-documented decision not to build as a research contribution, in papers and reviews.", "Imposition", "Participatory injustice", "In the 1990s the Hopi Tribe asked that material on Hopi cultural heritage be closed to the public, with access only by written permission of the tribal council, which led to a long dispute over publishing a Hopi dictionary."),
+c("", 1, "Getting ethics approval", "Did ethics approval ask the right people?", "University ethics boards are built around individual consent forms. Collective rights over a language, community review and data sovereignty rarely appear on the form, so a project can be approved without anyone from the language community saying yes.", "Who, besides your university, should be able to say no to this project?", "Check whether your ethics application names any community body that reviewed or approved the work.", "Build community review into your protocol, following frameworks such as TCPS 2 Chapter 9 or local research protocols.", "Push your ethics board to add questions on collective consent and data sovereignty.", "Imposition", "Participatory injustice", "Canada's research ethics policy (TCPS 2, Chapter 9) requires researchers to engage the relevant community when research is likely to affect an Indigenous community, not only to collect individual consent."),
+c("01", 1, "Collecting data", "Who said yes to this data?", "Scraped or inherited data rarely comes with real consent, payment or credit. Speakers become sources, not partners.", "Did anyone agree to this use, not just the original one?", "Write down where each of your datasets came from: who collected it, when, and on what terms.", "Budget for payment and co-authorship before you collect anything.", "Set up data agreements with community organisations, using principles such as CARE.", "Extraction", "Epistemic exploitation", "Te Hiku Media gathered te reo Māori recordings through its own Kōrero Māori app and turned away companies that wanted the data. Contributors keep ownership under its Kaitiakitanga licence."),
+c("", 1, "Asking for consent", "What exactly did your participants agree to?", "Consent forms in English or the state language, signed once, rarely cover how data will be reused, shared or used to train models years later.", "Could a participant explain, in their own words, what happens to their recordings?", "Check whether your consent form exists in the language your participants speak best.", "Make consent ongoing and collect only what you need: explain new uses, let participants withdraw, and design for privacy from the start.", "Share consent templates in local languages with others working on the language.", "Extraction", "Hermeneutical injustice", "Mozilla Common Voice releases recordings into the public domain (CC0). Contributors can ask for deletion, but their clips stay in earlier dataset versions that others have already downloaded."),
+c("02", 1, "Annotating or cleaning data", "Whose categories are these?", "Labels designed in English overwrite distinctions that matter to speakers, or filter them out as noise.", "What did your filter throw away, and who would have kept it?", "Read one paper by a speaker or linguist of the language before you design your labels.", "Let annotators propose and change categories, and keep their disagreements as data.", "Co-write annotation guidelines with linguists and community members.", "Imposition", "Contributory injustice", "NLPositionality found that popular hate-speech and social-acceptability datasets agree most with Western, white, college-educated annotators, and least with non-native English speakers."),
+c("", 1, "Hiring annotators", "Who does the labelling, and on what terms?", "Transcription, translation and labelling are often outsourced at very low pay, sometimes involving harmful content and little support. The people whose knowledge makes the data usable rarely appear in the paper.", "Would you do this work for what you're paying?", "Check what your annotators earn per hour after platform fees, and compare it with a local living wage.", "Pay at least a living wage, budget time for training and questions, and offer authorship where contributions shape the data.", "Report annotator pay and conditions in your papers, and expect it as a reviewer.", "Extraction", "Epistemic exploitation", "TIME found that Kenyan workers labelling toxic content for ChatGPT through the contractor Sama took home less than $2 an hour."),
+c("", 1, "Using translated or synthetic data", "Is this really the language?", "Machine-translated or LLM-generated data carries English structure and ideas into other languages. Models trained on it learn the translation, not the language.", "How much of your data was first written in English?", "Label which parts of your data are translated or generated, and report the share.", "Have speakers check a sample, and keep natively written text separate in training and evaluation.", "Build and share natively written datasets, crediting the writers by name.", "Imposition", "Hermeneutical injustice", "Thompson et al. found that, in lower-resource languages, machine-translated text makes up a large share of all web content, so “native” web data may be translation."),
+c("03", 1, "Training a model", "What does the model think your language is?", "Multilingual models lean on English. Smaller languages cost more tokens and get pulled towards English concepts and defaults.", "Which language is your model really reasoning in?", "Check how your tokeniser splits a sentence in each language you report on.", "Compare a small model built for one language with the large multilingual one, and report both.", "Share small models and adapters so speakers and local developers don't have to start from zero.", "Imposition", "Hermeneutical injustice", "Petrov et al. found that the same text can need up to 15 times more tokens in one language than another, so it costs more and fits less into the model's context."),
+c("", 1, "Using a commercial LLM", "Whose model are you thinking with?", "Prompting a closed model makes your results depend on a company's training data, updates and pricing. Using it to score outputs in languages it handles poorly can make weak systems look good.", "Could someone reproduce this in a year, and would a speaker agree with the model's scores?", "Record the exact model, version and date, and say why you used a closed model instead of an open one.", "Check LLM-based scores against native speakers' judgements before you rely on them.", "Support open models and evaluation by speakers, and ask for closed models to be justified when you review.", "Dependency", "Testimonial injustice", "Hada et al. found that GPT-4 used as an evaluator was biased towards higher scores, and called for calibration with native speakers, especially in low-resource and non-Latin-script languages."),
+c("04", 1, "Evaluating", "Who decides that it works?", "Benchmarks translated from English test what English speakers care about. A good average can hide a language that fails.", "Would a speaker agree with your error analysis?", "Report results per language, and add one sentence on what your benchmark can't tell you.", "Have speakers of the language choose the tasks and judge the outputs.", "Build evaluation sets with speakers and community organisations, with shared credit and ownership.", "Imposition", "Participatory injustice", "Global MMLU showed that translated MMLU questions mostly test Western-centric knowledge, and that model rankings change on the questions marked as culturally sensitive."),
+c("", 1, "Rolling it out", "Who hears about it, and how?", "Tools are often released as a paper and a repository, which reaches researchers but not the people who speak the language. Releasing to everyone at once also hides problems a small pilot would catch.", "How would a speaker who doesn't read NLP papers find out this exists?", "Ask your partners where people would actually hear about a new tool: radio, schools, community groups, social media.", "Pilot with a small, willing group first, and let partners lead how it is shared more widely.", "Work with schools, local media and organisations to make the tool reachable for everyone, not only the connected few.", "Dependency", "Participatory injustice", "Te Hiku Media gathered te reo Māori recordings in 2018 through a community competition on its Kōrero Māori app, so the project spread through the people it was for."),
+c("05", 1, "Releasing a system", "What happens when it gets someone's words wrong?", "When systems fail in high-stakes settings, like asylum applications, it's the speaker's own words that get distorted.", "Who carries the cost when the system is wrong?", "Add one paragraph to your paper or model card on where the system should not be used.", "Release smaller models and tools that speakers and local developers can run and adapt.", "Argue for funding many community-led builders, not one global model.", "Dependency", "Testimonial injustice", "Rest of World found that machine-translation errors in Dari and Pashto caused confusion in Afghan asylum cases, and contributed to at least one rejected claim."),
+c("", 1, "Measuring impact", "Did it help anyone?", "Papers report accuracy at publication time, not whether speakers used the tool, what changed for them, or what went wrong. Impact is claimed far more often than it is checked.", "What would the people you worked with say the project changed for them?", "Write down what success would look like for your partners, in their terms, next to your metrics.", "Plan a follow-up after release: who uses it, for what, and what failed.", "Publish follow-ups and negative results, and make room for them at venues.", "Imposition", "Participatory injustice", "When Blaschke et al. surveyed 327 speakers of German dialects, most favoured tools that understand dialect input, like virtual assistants, over tools that produce dialect, like machine translation."),
+c("", 1, "Sharing data and code", "Is open always good?", "Open data is a research norm, but the people whose voices and stories are in the data may want control over personal, sacred or cultural material. Releasing it can take that control away for good.", "Who should decide whether this data is public?", "Ask your community partners how the data should be shared before you upload it anywhere.", "Use access levels or licences your partners choose, such as Local Contexts labels.", "Support data governance that follows the CARE principles alongside FAIR, and community licences such as Kaitiakitanga, NOODL or Esethu.", "Extraction", "Contributory injustice", "The Passamaquoddy Tribe uses Local Contexts labels on material held at the Library of Congress, so the Tribe's own rules for access and use travel with it."),
+c("06", 1, "Writing a paper", "Whose knowledge do you cite?", "Speakers and local scholars get cited as data, not expertise. “Low-resource” describes people by what the field lacks.", "Who in your references speaks the language?", "Swap “low-resource” for a term that says why resources are missing, such as “underserved”.", "Cite community and non-English scholarship as expertise, and offer co-authorship.", "Publish summaries in the languages you work on.", "Imposition", "Testimonial injustice", "Nigatu et al. analysed 150 papers that call a language “low-resource” and found the label used for very different things, often without saying which."),
+c("07", 1, "Wrapping up a project", "What stays when you leave?", "When the funding ends, tools stop working and data becomes unreachable. The papers stay on your CV.", "Who can maintain this without you?", "List where every resource from your project lives, and who can access it.", "Plan the handover from the start: open tools, training, and data your community partners control.", "Push funders to pay for maintenance, and treat language tools as shared resources that speakers govern.", "Dependency", "Epistemic exploitation", "FirstVoices, run since 2003 by the First Peoples' Cultural Council in British Columbia, is open source and gives each language team full control of access and data, so archives don't depend on one researcher."),
+c("08", 2, "Starting a partnership", "Relationship or transaction?", "Speakers and community organisations are often brought in once the design is fixed, then thanked in the acknowledgements.", "What can your partners say no to?", "Find out which organisations already work on the language, and read what those organisations have published.", "Agree roles, payment, credit and decision-making in writing before work starts.", "Build partnerships that last beyond a single project.", "Extraction", "Testimonial injustice", "Masakhane brought speakers, translators, researchers and evaluators into every step of building machine translation for African languages, not only data collection."),
+c("09", 2, "Reviewing papers", "What counts as a contribution?", "Community-centred work gets told it's “not NLP” or “just a resource”, so researchers stop doing it.", "Would you accept this paper if it were about English?", "In your next review, judge the paper against its own goals before asking for state of the art.", "Describe your own contributions in terms your partners would recognise.", "Push for review guidelines that value participatory work.", "Imposition", "Contributory injustice", "For instance: a review that says “limited novelty, mainly a dataset” judges the first speech corpus for a language by the standards of a methods paper."),
+c("10", 2, "Teaching", "What are we teaching the next generation?", "Ethics as the last lecture teaches students to build first and ask what it's for later.", "Which of your readings come from outside computer science?", "Add one reading from linguistics, anthropology or critical theory to your next session.", "Have students write a positionality statement alongside their technical project.", "Design and teach courses together with humanities colleagues.", "Imposition", "Hermeneutical injustice", "For instance: spend 20 minutes of a lab on building datasets asking whose language the data represents, instead of saving ethics for the final lecture."),
+c("", 2, "Sharing skills", "Are you leaving skills behind, or only tools?", "Projects hand over a model or an app but keep the know-how with the researchers. When something breaks or needs changing, speakers have to wait for outsiders again.", "Who in your partner organisation could build the next version without you?", "Write a short guide to one part of your work in plain language, for someone who knows the language but not NLP.", "Budget time for training, co-created tutorials and mentoring as real project outputs.", "Support community-led training initiatives, and count teaching and mentoring as research contributions.", "Dependency", "Participatory injustice", "Masakhane pairs linguists with machine translation practitioners, offers mentors at weekly meetings, and shares a notebook that lets anyone who knows a language train a first model."),
+c("11", 2, "Writing a grant", "Who gets to build?", "Most money goes to a few big models. Spread across many local builders, it could reach far more languages.", "Would £2 million to one large consortium do more than £200,000 each to ten community-led projects, or £20,000 each to a hundred?", "Put community partners in the budget as paid collaborators, not participants.", "Report your compute and costs so others can see what this work needs.", "Argue for funding many small, local builders alongside large models.", "Dependency", "Participatory injustice", "Masakhane, a grassroots network of researchers across Africa, produced machine translation benchmarks for many African languages: an example of what many small builders can do."),
+c("", 2, "Presenting at a conference", "Who can be in the room?", "Visa refusals, travel costs and venues concentrated in a few countries keep many researchers, and most speakers, out of conversations about their own languages.", "Who working on this language couldn't come to present it?", "Offer to present jointly, or share your slot with a co-author who speaks the language.", "Budget travel and visa costs for community co-authors from the start.", "Push for hybrid formats, fee waivers and venues beyond the usual few countries.", "Imposition", "Participatory injustice", "After African researchers were refused visas for NeurIPS in Canada, ICLR 2020 was planned for Addis Ababa, Ethiopia. It later moved online because of COVID-19."),
+c("", 2, "Partnering with industry", "Whose interests does the partnership serve?", "Industry partners bring compute and data, but often keep the models and set the terms. Speakers can end up relying on a product that nobody local can change.", "Who owns the data and the model when the partnership ends?", "Read the data and IP terms of your partner agreement, and share them with community partners.", "Negotiate community ownership, or a licence back, before you sign.", "Push for public and community-owned infrastructure for language technology.", "Dependency", "Participatory injustice", "Te Hiku Media turned down companies that wanted its te reo Māori data and built its own speech recognition. Its licence bars use for surveillance or discrimination."),
+c("", 2, "Talking to policymakers", "Who shapes the rules your work depends on?", "Laws on language rights, data protection, AI regulation and research funding decide what is possible for speakers. Researchers with relevant evidence often stay out of these debates.", "Which policy decision would most change things for the people you work with?", "Find out which laws or policies cover the language you work on, such as language rights, data protection or AI regulation.", "Share your findings with the public bodies responsible, in a short, readable form, together with your partners.", "Join consultations on AI and language policy, and support your partners in speaking for themselves.", "Imposition", "Participatory injustice", "Peru's language law (Law 29735) and its 2016 regulations require the state to progressively use the official Indigenous language where it predominates, giving it the same legal value as Spanish."),
+c("", 3, "Reflecting on my own position", "Where do you stand?", "Your nationality, institution, funding and languages shape what you notice and what you can ask for. Leaving them out makes the work look neutral when it isn't.", "What can you see from where you stand, and what can't you?", "Write three sentences on your relationship to the language and community you work with.", "Add a positionality statement to your next paper, and revisit it as the project changes.", "Make room for positionality in lab meetings, reviews and teaching.", "Imposition", "Hermeneutical injustice", "For instance: “I don't speak this language. My UK university funded the project and stores the recordings; decisions about access were made with our partner organisation.”"),
+c("", 3, "Working on my own language", "Are you being asked to speak for everyone?", "Researchers who work on their own language are often expected to represent a whole group, check colleagues' data for free, and open doors to their community, while others take the credit.", "Which of your unpaid tasks would be paid work if someone else did them?", "List the explaining, checking and introductions you did for others this term, and decide which you want to keep doing.", "Present your contribution as expertise, with authorship and budget, not as help.", "If you work with speakers, credit and pay this work, and don't make one person the project's only link to a community.", "Extraction", "Epistemic exploitation", "Berenstain describes this labour as unrecognised, unpaid and emotionally taxing. For instance: being the only speaker in a lab, asked to check every dataset in your language without credit."),
+c("12", 3, "Choosing compute and model size", "What does this cost, and who pays?", "Training and running large models uses energy, water and hardware. The costs often land on places that benefit least from the models.", "Do you need the biggest model, or just the most familiar one?", "Estimate and report the compute and energy of your last experiment, with a tool such as CodeCarbon.", "Start with the smallest model that does the job, and justify every step up.", "Push venues and funders to ask for compute and energy reporting.", "Extraction", "Beyond epistemic injustice: environmental harm", "Strubell et al. estimated that tuning one large Transformer with neural architecture search emitted about 626,000 lb of CO₂, nearly five times a car's lifetime emissions."),
+c("13", 3, "Describing a language", "Why is this language “low-resource”?", "Languages lack data for reasons: colonisation, state language policy, borders, banned schooling. Calling it a data gap hides who created the gap.", "Who decided which languages count as official here, and when?", "Add two sentences to your paper on why the language has little data, not only that it does.", "Read the language's history and politics, ideally written by its speakers.", "Work with historians, linguists and area specialists, not only NLP colleagues.", "Imposition", "Hermeneutical injustice", "Quechua, spoken in the Andes for centuries, only became an official language of Peru in 1975. Little digital data is a result of that history, not a natural fact."),
+c("14", 3, "Choosing a variety or script", "Which version of the language are you building?", "Choosing a standard variety, dialect or script is a political choice. It can favour the capital, the church or the state over everyday speakers.", "Whose way of speaking becomes “the” language in your dataset?", "Name the variety and script you use, and say who speaks it.", "Ask the speakers you work with which varieties matter most, before you collect.", "Document and support varieties, not just the standard.", "Imposition", "Contributory injustice", "Hofmann et al. showed that language models judge speakers of African American English more negatively than speakers of Standard American English, for the same content."),
+c("", 3, "Working with a mainly spoken language", "What if the language lives mostly in speech?", "Many of the world's languages are used mainly in speech, but NLP assumes text: tokenisers, written benchmarks, translation. Building for text can serve outsiders more than the people who speak the language every day.", "How do speakers actually use their language, and is writing part of that?", "Find out how much of the language's daily use is spoken, and whether speakers write it at all.", "Design for speech and conversation first, with speakers, rather than forcing a text pipeline.", "Create benchmarks and venues for spoken and oral-first language work.", "Imposition", "Hermeneutical injustice", "Bird and Yibarbuk worked for five years in Gunbalanya, northern Australia, where Kunwinjku is used for local life. The work moved away from treating language as data, towards simple speech-based tools shaped by local interests."),
+c("", 3, "Hearing many voices", "Who speaks for the community?", "No community speaks with one voice. Leaders, elders, young people, women, diaspora speakers and speakers of different varieties may want different things, and the people easiest to reach are not always representative.", "Whose views would you miss if you only spoke to the people who answered your first email?", "List who you have heard from so far, and who is missing.", "Seek out views across age, gender, variety and place, and record disagreements instead of averaging them away.", "Share decision-making across several groups, not through a single gatekeeper.", "Imposition", "Testimonial injustice", "Blaschke et al. found that attitudes to language technology among German dialect speakers varied between subgroups, so there was no single “speaker view” to design for."),
+c("15", 3, "Writing about the people I work with", "Who is “we” in your paper?", "Phrases like “these communities” or “helping them” cast researchers as rescuers and speakers as recipients. The framing decides who counts as an expert.", "Would the people you describe recognise themselves as partners in your text?", "Search your draft for “they”, “them” and “these communities”, and rewrite one sentence to name people and their role.", "Credit community members by name and role, with their consent, as contributors.", "Call out saviour framing in talks, reviews and calls for papers.", "Dependency", "Testimonial injustice", "For instance: “We helped these communities build a dataset” becomes “Speakers in two villages and the regional language council co-designed the dataset; three of them are co-authors.”"),
+c("16", 3, "Thinking about misuse", "Who else could use this?", "Speech and translation tools for minoritised languages can also be used to monitor the people who speak those languages, especially where a state is hostile to the language.", "What would happen if this tool reached the wrong institution?", "Write down one way your tool could be used against its own speakers.", "Decide with partners who gets access, and build in the controls your partners ask for.", "Share risk assessments with others working on the same language.", "Extraction", "Beyond epistemic injustice: surveillance", "Human Rights Watch reported that police in Xinjiang, home to 11 million Uyghurs, bought voice-pattern collection systems for a national voice biometric database.")
+].map((x) => {
+const R = this.refs();
+const list = (R[x.activity] || []).slice();
+if (R.__coactFor.indexOf(x.activity) >= 0) list.push(R.__coact);
+const EV = this.evidence();
+return Object.assign(x, { refs: list.map(([label, url]) => ({ label, url })), ev: EV[x.activity] || "Argument" });
+});
+}
+equate() {
+const A = "AI resources", D = "Digital infrastructure", S = "Socioeconomic conditions", N = "Not measured";
+const nm = "The index shows whether technology is feasible, not whether speakers want it.";
+return {
+"Checking what already exists": [A, "Affects documentation archives, keyboards and models the index already counts."],
+"Collecting data": [A, "Affects the data volume the index counts."],
+"Annotating or cleaning data": [A, "Affects data quality, which presence counts cannot show."],
+"Using translated or synthetic data": [A, "Machine translation can inflate the web data volume the index counts."],
+"Training a model": [A, "Affects the models on Hugging Face that the index counts."],
+"Using a commercial LLM": [A, "Affects model availability and openness."],
+"Evaluating": [A, "Affects benchmark coverage, which the index counts from the ACL Anthology."],
+"Sharing data and code": [A, "Affects data availability."],
+"Writing a paper": [A, "Affects the benchmark counts the index takes from the ACL Anthology."],
+"Wrapping up a project": [A, "Affects whether models and tools stay usable."],
+"Reviewing papers": [A, "Affects which resources get published."],
+"Choosing a variety or script": [A, "Affects keyboards and grammatical documentation."],
+"Working with a mainly spoken language": [A, "Affects speech corpora and documentation archives."],
+"Rolling it out": [D, "Depends on who has the devices and connection to use it."],
+"Releasing a system": [D, "Depends on who can reach the system, and who carries its errors."],
+"Choosing compute and model size": [D, "Affects whether tools run on local devices and connections."],
+"Hiring annotators": [S, "Affects income from language work."],
+"Teaching": [S, "Affects STEM graduates and access to universities."],
+"Sharing skills": [S, "Affects education and distance to a university."],
+"Writing a grant": [S, "Affects research and development spending."],
+"Presenting at a conference": [S, "Affects access to the research community."],
+"Talking to policymakers": [S, "Affects institutional status and legislation."],
+"Describing a language": [S, "Relates to institutional status and endangerment."],
+"Working on my own language": [S, "Affects local research capacity."],
+"Thinking about misuse": [S, "Relates to cybersecurity legislation."],
+"Starting a project": [N, nm], "Deciding whether to build": [N, nm], "Getting ethics approval": [N, "Community review is outside what the index measures."], "Asking for consent": [N, "Informed, ongoing consent is outside what the index measures."], "Measuring impact": [N, "The index measures readiness, not benefit after release."], "Starting a partnership": [N, "Roles and decision-making are outside what the index measures."], "Partnering with industry": [N, "Ownership of data and models is outside what the index measures."], "Reflecting on my own position": [N, "Researcher positionality is outside what the index measures."], "Hearing many voices": [N, "Diversity within communities is outside what the index measures."], "Writing about the people I work with": [N, "How speakers are represented is outside what the index measures."]
+};
+}
+evidence() {
+const E = "Empirical study", D = "Documented case", P = "Policy document", I = "Illustrative";
+return {
+"Annotating or cleaning data": E, "Using translated or synthetic data": E, "Training a model": E, "Using a commercial LLM": E, "Evaluating": E, "Writing a paper": E, "Measuring impact": E, "Choosing compute and model size": E, "Choosing a variety or script": E, "Hearing many voices": E,
+"Starting a project": D, "Checking what already exists": D, "Deciding whether to build": D, "Collecting data": D, "Asking for consent": D, "Hiring annotators": D, "Rolling it out": D, "Releasing a system": D, "Sharing data and code": D, "Wrapping up a project": D, "Starting a partnership": D, "Sharing skills": D, "Writing a grant": D, "Presenting at a conference": D, "Partnering with industry": D, "Working with a mainly spoken language": D, "Thinking about misuse": D,
+"Getting ethics approval": P, "Talking to policymakers": P, "Describing a language": P,
+"Reviewing papers": I, "Teaching": I, "Reflecting on my own position": I, "Working on my own language": I, "Writing about the people I work with": I
+};
+}
+refs() {
+const S = {
+bird: ["Bird (2020). Decolonising Speech and Language Technology. COLING.", "https://aclanthology.org/2020.coling-main.313"],
+nekoto: ["Nekoto et al. (2020). Participatory Research for Low-resourced Machine Translation. Findings of EMNLP.", "https://aclanthology.org/2020.findings-emnlp.195"],
+care: ["Carroll et al. (2020). The CARE Principles for Indigenous Data Governance. Data Science Journal.", "https://doi.org/10.5334/dsj-2020-043"],
+lc: ["Local Contexts. Traditional Knowledge and Biocultural Labels.", "https://localcontexts.org/labels/about-the-labels/"],
+santy: ["Santy et al. (2023). NLPositionality: Characterizing Design Biases of Datasets and Models. ACL.", "https://aclanthology.org/2023.acl-long.505"],
+helm: ["Helm et al. (2024). Diversity and language technology: how language modeling bias causes epistemic injustice. Ethics and Information Technology.", "https://link.springer.com/article/10.1007/s10676-023-09742-6"],
+thompson: ["Thompson et al. (2024). A Shocking Amount of the Web is Machine Translated. Findings of ACL.", "https://aclanthology.org/2024.findings-acl.103"],
+kreutzer: ["Kreutzer et al. (2022). Quality at a Glance: An Audit of Web-Crawled Multilingual Datasets. TACL.", "https://aclanthology.org/2022.tacl-1.4"],
+petrov: ["Petrov et al. (2023). Language Model Tokenizers Introduce Unfairness Between Languages. NeurIPS.", "https://proceedings.neurips.cc/paper_files/paper/2023/hash/74bb24dca8334adce292883b4b651eda-Abstract.html"],
+gmmlu: ["Singh et al. (2025). Global MMLU: Understanding and Addressing Cultural and Linguistic Biases in Multilingual Evaluation. ACL.", "https://aclanthology.org/2025.acl-long.919"],
+row: ["Deck (2023). AI translation is jeopardizing Afghan asylum claims. Rest of World.", "https://restofworld.org/2023/ai-translation-errors-afghan-refugees-asylum/"],
+cards: ["Mitchell et al. (2019). Model Cards for Model Reporting. FAccT.", "https://doi.org/10.1145/3287560.3287596"],
+nigatu: ["Nigatu et al. (2024). The Zeno's Paradox of ‘Low-Resource’ Languages. EMNLP.", "https://aclanthology.org/2024.emnlp-main.983"],
+joshi: ["Joshi et al. (2020). The State and Fate of Linguistic Diversity and Inclusion in the NLP World. ACL.", "https://aclanthology.org/2020.acl-main.560"],
+fiesler: ["Fiesler, Garrett & Beard (2020). What Do We Teach When We Teach Tech Ethics? A Syllabi Analysis. SIGCSE.", "https://doi.org/10.1145/3328778.3366825"],
+visa: ["VentureBeat (2019). Canada is denying travel visas to AI researchers headed to NeurIPS — again.", "https://venturebeat.com/2019/11/09/canada-is-denying-travel-visas-to-ai-researchers-headed-to-neurips-again/"],
+strubell: ["Strubell, Ganesh & McCallum (2019). Energy and Policy Considerations for Deep Learning in NLP. ACL.", "https://aclanthology.org/P19-1355"],
+water: ["Li et al. (2023). Making AI Less “Thirsty”: Uncovering and Addressing the Secret Water Footprint of AI Models.", "https://arxiv.org/abs/2304.03271"],
+codecarbon: ["CodeCarbon: track the emissions of your compute.", "https://codecarbon.io"],
+hofmann: ["Hofmann et al. (2024). AI generates covertly racist decisions about people based on their dialect. Nature.", "https://doi.org/10.1038/s41586-024-07856-5"],
+hrw: ["Human Rights Watch (2017). China: Voice Biometric Collection Threatens Privacy.", "https://www.hrw.org/news/2017/10/22/china-voice-biometric-collection-threatens-privacy"],
+dz: ["WordWeaver documentation: Onkwawenna Kentyohkwa & Kawennón:nis.", "https://wordweaver.mothertongues.org/docs/intro"],
+dz2: ["Kazantseva et al. (2018). Kawennón:nis: the Wordmaker for Kanyen'kéha. Workshop on Polysynthetic Languages.", "https://aclanthology.org/W18-4806/"],
+tehiku: ["The Spinoff (2022). Inside the fight for Māori data sovereignty.", "https://thespinoff.co.nz/atea/29-07-2022/indigenous-data-sovereignty-will-make-the-internet-a-better-place-for-maori"],
+tehiku2: ["IEEE Spectrum. Māori AI voice model rejects Big Tech ownership.", "https://spectrum.ieee.org/indigenous-ai-voice-models-maori"],
+cv: ["Mozilla Support. Common Voice accounts: managing account data.", "https://support.mozilla.org/en-US/kb/common-voice-accounts-managing-account-data"],
+quechua: ["Peru, Decreto Ley 21156 (27 May 1975), recognising Quechua as an official language.", "https://axl.cefan.ulaval.ca/amsudant/perou-loi1975.htm"],
+iclr: ["VentureBeat (2018). Major AI conference is moving to Africa in 2020 due to visa issues.", "https://venturebeat.com/ai/major-ai-conference-is-moving-to-africa-in-2020-due-to-visa-issues/"],
+pipeline: ["First Peoples' Cultural Council. FirstVoices.", "https://fpcc.ca/firstvoices/"],
+tcps: ["TCPS 2 (2022), Chapter 9: Research Involving the First Nations, Inuit, and Métis Peoples of Canada.", "https://ethics.gc.ca/eng/tcps2-eptc2_2022_chapter9-chapitre9.html"],
+time: ["Perrigo (2023). OpenAI Used Kenyan Workers on Less Than $2 Per Hour to Make ChatGPT Less Toxic. TIME.", "https://time.com/6247678/openai-chatgpt-kenya-workers/"],
+hada: ["Hada et al. (2024). Are Large Language Model-based Evaluators the Solution to Scaling Up Multilingual Evaluation? Findings of EACL.", "https://aclanthology.org/2024.findings-eacl.71"],
+palmer: ["Palmer, Smith & Spirling (2024). Using proprietary language models in academic research requires explicit justification. Nature Computational Science.", "https://doi.org/10.1038/s43588-023-00585-1"],
+blaschke: ["Blaschke et al. (2024). What Do Dialect Speakers Want? A Survey of Attitudes Towards Language Technology for German Dialects. ACL.", "https://aclanthology.org/2024.acl-short.74"],
+berenstain: ["Berenstain (2016). Epistemic Exploitation. Ergo.", "https://philarchive.org/archive/NOREE-2"],
+bird24: ["Bird & Yibarbuk (2024). Centering the Speech Community. EACL.", "https://aclanthology.org/2024.eacl-long.50"],
+bird22: ["Bird (2022). Local Languages, Third Spaces, and other High-Resource Scenarios. ACL.", "https://aclanthology.org/2022.acl-long.539"],
+wwnrc: ["National Research Council Canada. Revitalizing Indigenous languages through mobile apps and human connections (2019).", "https://www.canada.ca/en/national-research-council/news/2019/12/revitalizing-indigenous-languages-through-mobile-apps-and-human-connections.html"],
+hopi: ["Hopi Dictionary / Hopìikwa Lavàytutuveni: publication controversies (overview).", "https://en.wikipedia.org/wiki/Hopi_Dictionary/Hop%C3%ACikwa_Lav%C3%A0ytutuveni"],
+masamt: ["Masakhane machine translation repository (mentoring, notebooks, benchmarks).", "https://github.com/masakhane-io/masakhane-mt"],
+masafaq: ["Masakhane FAQ: how speakers and developers can contribute.", "https://sites.google.com/view/masakhane/faq"],
+peru29735: ["Panizo Jansana (2016). From the monolingual to the multilingual State: language rights of the indigenous peoples in Peru.", "https://research.ncl.ac.uk/traduciendoculturasperu/actividadesyeventos/eventoseneuropa/centreforlatinamericanandcaribbeanstudiessc/AGUSTIN%20Ponencia%20Newcastle%20ENG%20LISTO%20-%20web.pdf"]
+};
+return {
+__coact: ["COACT: A Community-Centred, Participatory and Actionable Roadmap for Equitable Language AI. AI & Society (forthcoming).", "https://ltl.mmll.cam.ac.uk/coact.pdf"],
+__coactFor: ["Starting a project", "Checking what already exists", "Deciding whether to build", "Getting ethics approval", "Collecting data", "Asking for consent", "Annotating or cleaning data", "Hiring annotators", "Evaluating", "Measuring impact", "Rolling it out", "Sharing data and code", "Wrapping up a project", "Starting a partnership", "Sharing skills", "Writing a grant", "Talking to policymakers", "Hearing many voices", "Choosing compute and model size"],
+"Checking what already exists": [S.wwnrc, S.dz],
+"Deciding whether to build": [S.hopi, S.bird],
+"Rolling it out": [S.tehiku],
+"Sharing skills": [S.masamt, S.masafaq],
+"Talking to policymakers": [S.peru29735],
+"Hearing many voices": [S.blaschke],
+"Getting ethics approval": [S.tcps, S.care],
+"Hiring annotators": [S.time],
+"Using a commercial LLM": [S.hada, S.palmer],
+"Measuring impact": [S.blaschke],
+"Working on my own language": [S.berenstain],
+"Working with a mainly spoken language": [S.bird24, S.bird22],
+"Starting a project": [S.dz, S.dz2, S.bird],
+"Collecting data": [S.tehiku, S.bird, S.care],
+"Asking for consent": [S.cv, S.care],
+"Wrapping up a project": [S.pipeline],
+"Writing a grant": [S.nekoto],
+"Partnering with industry": [S.tehiku, S.tehiku2],
+"Annotating or cleaning data": [S.santy, S.helm],
+"Using translated or synthetic data": [S.thompson, S.kreutzer],
+"Training a model": [S.petrov, S.helm],
+"Evaluating": [S.gmmlu],
+"Releasing a system": [S.row, S.cards],
+"Sharing data and code": [S.care, S.lc],
+"Writing a paper": [S.nigatu],
+"Starting a partnership": [S.nekoto, S.bird],
+"Sharing data and code": [S.lc, S.care],
+"Reviewing papers": [S.joshi],
+"Teaching": [S.fiesler],
+"Presenting at a conference": [S.visa, S.iclr],
+"Reflecting on my own position": [S.santy],
+"Choosing compute and model size": [S.strubell, S.water, S.codecarbon],
+"Describing a language": [S.quechua, S.nigatu, S.joshi, S.bird],
+"Choosing a variety or script": [S.helm, S.hofmann],
+"Writing about the people I work with": [S.bird],
+"Thinking about misuse": [S.hrw]
+};
+}
+renderVals() {
+const SEASON = 182 * 24 * 3600 * 1000;
+const S = this.state;
+const now = Date.now() + S.offset;
+const raw = this.data();
+const all = [1, 2, 3].reduce((acc, p) => acc.concat(raw.filter((x) => x.part === p)), []).map((x, i) => Object.assign({}, x, { id: String(i).padStart(2, "0") }));
+const sel = S.sel;
+const doneMap = S.done || {};
+const notes = S.notes || {};
+const custom = S.custom || [];
+const entry = (a) => doneMap[a] || null;
+const lvl = (a) => { const e = entry(a); return e ? Math.max(0, Math.min(3, Number(e.l) || 0)) : 0; };
+const old = (t) => now - (t || 0) > SEASON;
+const isStale = (a) => lvl(a) > 0 && old(entry(a).t);
+const noteFresh = (a) => !!notes[a] && !old(notes[a].t);
+const prereq = {
+"Sharing data and code": ["Starting a partnership", "You can't share data on your partners' terms before you know who your partners are."],
+"Partnering with industry": ["Starting a partnership", "Community partners need to be at the table before industry is."],
+"Writing a grant": ["Starting a partnership", "You can't budget for community partners you haven't met."],
+"Releasing a system": ["Evaluating", "Know where it fails before you release it."]
+};
+const isLocked = (a) => !!prereq[a] && lvl(prereq[a][0]) < 1 && lvl(a) < 1;
+let freshPts = 0, stalePts = 0, tendedN = 0, wiltN = 0;
+all.forEach((x) => {
+const L = lvl(x.activity);
+if (L > 0) { if (isStale(x.activity)) { stalePts += L; wiltN++; } else { freshPts += L; tendedN++; } }
+const nt = notes[x.activity];
+if (nt && nt.done) { if (old(nt.dt)) { stalePts += 1; wiltN++; } else { freshPts += 1; tendedN++; } }
+});
+const cl = (p) => Math.max(0, Math.min(3, Number(p.l) || 0));
+const cStale = (p) => cl(p) > 0 && old(p.lt);
+custom.forEach((p) => { const l = cl(p); if (l > 0) { if (cStale(p)) { stalePts += l; wiltN++; } else { freshPts += l; tendedN++; } } });
+const grow = freshPts + stalePts;
+const selC = S.selC != null && custom[S.selC] ? S.selC : null;
+const tile = (x, i) => {
+const on = i === sel && selC === null;
+const L = lvl(x.activity);
+const st = isStale(x.activity);
+const fillOn = st ? "#CBC79E" : (on ? "#9CB255" : "#4B6B23");
+return { done: L > 0, locked: isLocked(x.activity), lvlLabel: L + " of 3 levels" + (st ? ", needs tending" : ""), d1: L >= 1 ? fillOn : "none", d2: L >= 2 ? fillOn : "none", d3: L >= 3 ? fillOn : "none", id: x.id, activity: x.activity, pressed: on ? "true" : "false", bg: on ? "#1D2116" : "#F6F4E4", fg: on ? "#F0EEDB" : "#1D2116", bd: on ? "#1D2116" : "#CBC79E", num: on ? "#9CB255" : "#4B6B23", pick: () => this.setState({ sel: i, selC: null, edit: null }) };
+};
+const tiles = all.map(tile);
+const n = (sel + 1) % all.length;
+const order = [1, 13, 3, 7, 9, 2, 16, 6, 4, 8, 14, 10, 5, 11, 17, 12, 15, 18, 20, 19, 21, 22, 23];
+const E = order.length;
+const mv = {};
+const total = all.length * 3 + custom.length * 3;
+const rounds = Math.max(1, Math.ceil((total - E) / E));
+order.forEach((el, k) => {
+const born = grow >= k + 1;
+let extra = 0;
+for (let m = 0; m < rounds; m++) { if (grow >= E + k + 1 + m * E) extra++; }
+mv["e" + el] = born ? (k + 1 <= freshPts ? 1 : 0.35) : 0;
+mv["s" + el] = born ? 0.62 + 0.38 * (extra / rounds) : 0.3;
+});
+const cf = {};
+for (let k = 0; k < 6; k++) { const p = custom[k]; cf["o" + (k + 1)] = p ? (cStale(p) ? 0.35 : 1) : 0; cf["s" + (k + 1)] = p ? 1 : 0.3; }
+const profiles = [
+{ min: 0, name: "Seed", short: "first engagement", text: "Engaging with these questions for the first time. A useful starting point is one card that matches your current work." },
+{ min: 12, name: "Sprout", short: "individual practice", text: "Beginning to change individual research practice. The next step is to build these practices into the design of a project." },
+{ min: 32, name: "Pollinator", short: "practice across projects", text: "Carrying practices across projects and collaborations, where they begin to shape the work of others." },
+{ min: 58, name: "Gardener", short: "institutional practice", text: "Shaping the conditions of research: how work is reviewed, what is taught, and how funding is allocated." },
+{ min: 85, name: "Keystone", short: "field-level practice", text: "Sustaining practices that support the wider research ecosystem. These depend on continued attention, and on bringing colleagues into the work." }
+];
+let prof = profiles[0];
+profiles.forEach((p) => { if (freshPts >= p.min) prof = p; });
+const groups = [[1, "your research"], [2, "your roles"], [3, "everyday practice"]].map(([part, label]) => {
+const xs = all.filter((x) => x.part === part);
+return { part, label, share: xs.reduce((s, x) => s + (isStale(x.activity) ? 0 : lvl(x.activity)), 0) / (xs.length * 3) };
+});
+const sorted = groups.slice().sort((a, b) => b.share - a.share);
+const weakG = sorted[sorted.length - 1];
+const open = (x) => lvl(x.activity) < 3 && !isLocked(x.activity);
+let sIdx = all.findIndex((x) => isStale(x.activity));
+const tendFirst = sIdx >= 0;
+if (sIdx < 0) sIdx = all.findIndex((x) => x.part === weakG.part && open(x));
+if (sIdx < 0) sIdx = all.findIndex(open);
+const c0 = all[sel];
+const a = c0.activity;
+const L = lvl(a);
+const locked = isLocked(a);
+const setL = (v) => this.persist({ done: Object.assign({}, doneMap, { [a]: { l: v, t: now } }) });
+const lockIdx = prereq[a] ? all.findIndex((x) => x.activity === prereq[a][0]) : -1;
+const hasNote = !!notes[a];
+const noteOpen = S.noteOpenFor === a;
+const nObj = notes[a] || {};
+const noteDone = !!nObj.done;
+const noteStale = noteDone && old(nObj.dt);
+let cur = Object.assign({}, c0, {
+builtin: true, isCustom: false, viewing: true, editing: false,
+evBg: ({ "Empirical study": "#9CB255", "Documented case": "#D9E3B5", "Policy document": "#E1DEC0", "Illustrative": "transparent" })[c0.ev] || "transparent",
+evBd: c0.ev === "Illustrative" ? "#CBC79E" : "transparent",
+eqDim: (this.equate()[a] || ["Not measured", ""])[0],
+eqNote: (this.equate()[a] || ["", "The index shows whether technology is feasible, not whether speakers want it."])[1],
+eqBg: ({ "AI resources": "#1D2116", "Digital infrastructure": "#4B6B23", "Socioeconomic conditions": "#9CB255" })[(this.equate()[a] || ["Not measured"])[0]] || "transparent",
+eqFg: ({ "AI resources": "#F0EEDB", "Digital infrastructure": "#F6F4E4", "Socioeconomic conditions": "#1D2116" })[(this.equate()[a] || ["Not measured"])[0]] || "#4B6B23",
+eqBd: ((this.equate()[a] || ["Not measured"])[0] === "Not measured") ? "#4B6B23" : "transparent",
+hasRefs: (c0.refs || []).length > 0, refCount: (c0.refs || []).length,
+noteDone,
+noteBg: noteDone ? (noteStale ? "#E1DEC0" : "#E6ECCF") : "#F0EEDB",
+noteStatus: !noteDone ? "Tick once you have adopted this alternative. It counts like any other practice." : noteStale ? "Review needed: untick and tick again if this is still your practice." : "Recorded as a current practice.",
+toggleNoteDone: () => this.persist({ notes: Object.assign({}, notes, { [a]: Object.assign({}, nObj, { done: !noteDone, dt: now }) }) }),
+stale: isStale(a),
+renew: () => setL(L),
+lapse: () => setL(0),
+locked,
+lockName: prereq[a] ? prereq[a][0] : "",
+lockWhy: prereq[a] ? prereq[a][1] : "",
+goLock: () => { if (lockIdx >= 0) this.setState({ sel: lockIdx }); },
+c1: L >= 1, c2: L >= 2, c3: L >= 3,
+dis1: locked, dis2: L < 1, dis3: L < 2,
+op1: locked ? 0.45 : 1, op2: L < 1 ? 0.45 : 1, op3: L < 2 ? 0.45 : 1,
+t1: () => setL(L >= 1 ? 0 : 1),
+t2: () => setL(L >= 2 ? 1 : 2),
+t3: () => setL(L >= 3 ? 2 : 3),
+hint: L === 0 ? "Begin with the first step; each level opens the next." : L === 1 ? "The project-level step is now available." : L === 2 ? "One level remains: the step taken with others." : "All three levels recorded. The practice stays current only while it is maintained.",
+doneLabel: L >= 1 ? "Part of my current practice" : "I have done this, or already do so",
+boxBg: L >= 1 ? "#4B6B23" : "transparent",
+boxBd: L >= 1 ? "#9CB255" : "#454B30",
+boxFg: L >= 1 ? "#F6F4E4" : "#E1DEC0",
+hasNote, noteText: hasNote ? notes[a].text : "", noteOpen,
+noteBtn: hasNote ? "Edit alternative" : "Record an alternative",
+toggleNote: () => this.setState({ noteOpenFor: noteOpen ? null : a, draftNote: hasNote ? notes[a].text : "" }),
+saveNote: () => {
+const txt = (S.draftNote || "").trim();
+const nn = Object.assign({}, notes);
+if (txt) nn[a] = Object.assign({}, nObj, { text: txt, t: now }); else delete nn[a];
+this.persist({ notes: nn });
+this.setState({ noteOpenFor: null });
+},
+noteMail: this.mail("Guideline cards: a different view on “" + a + "”", "Card: " + c0.title + "\n\n" + (S.draftNote || "") + "\n")
+});
+const updC = (i, patch) => this.persist({ custom: custom.map((q, j) => j === i ? Object.assign({}, q, patch) : q) });
+const customList = custom.map((p, i) => {
+const on = selC === i;
+const l = cl(p);
+const st = cStale(p);
+const fillOn = st ? "#CBC79E" : (on ? "#9CB255" : "#4B6B23");
+return { activity: p.title, done: l > 0, op: st ? 0.35 : 1, lvlLabel: l + " of 3 levels", d1: l >= 1 ? fillOn : "none", d2: l >= 2 ? fillOn : "none", d3: l >= 3 ? fillOn : "none", pressed: on ? "true" : "false", bg: on ? "#1D2116" : "#F6F4E4", fg: on ? "#F0EEDB" : "#1D2116", bd: on ? "#1D2116" : "#9CB255", num: on ? "#9CB255" : "#4B6B23", pick: () => this.setState({ selC: i, edit: null }) };
+});
+const editFor = (p) => ({ title: p.title || "", why: p.why || "", today: p.today || "", q: p.q || "", next: p.next || "", others: p.others || "" });
+if (selC !== null) {
+const p = custom[selC];
+const l = cl(p);
+const setCL = (v) => updC(selC, { l: v, lt: now });
+const editing = !!S.edit;
+cur = {
+builtin: false, isCustom: true, editing, viewing: !editing,
+stale: cStale(p), renew: () => setCL(l), lapse: () => setCL(0),
+id: "My own", activity: "Your practice",
+title: p.title,
+why: p.why || "Why does this matter? Edit the card to say it in your words.",
+today: p.today || "Edit the card to add a first step you can take this week.",
+q: p.q || "What would make this part of how you work?",
+next: p.next || "How could this become part of your next project?",
+others: p.others || "How could it spread beyond you?",
+locked: false, lockName: "", lockWhy: "", goLock: () => {},
+c1: l >= 1, c2: l >= 2, c3: l >= 3,
+dis1: false, dis2: l < 1, dis3: l < 2,
+op1: 1, op2: l < 1 ? 0.45 : 1, op3: l < 2 ? 0.45 : 1,
+t1: () => setCL(l >= 1 ? 0 : 1),
+t2: () => setCL(l >= 2 ? 1 : 2),
+t3: () => setCL(l >= 3 ? 2 : 3),
+hint: l === 0 ? "Begin with the first step; each level opens the next." : l === 1 ? "The project-level step is now available." : l === 2 ? "One level remains: the step taken with others." : "All three levels recorded. The practice stays current only while it is maintained.",
+doneLabel: l >= 1 ? "Part of my current practice" : "I have done this, or already do so",
+boxBg: l >= 1 ? "#4B6B23" : "transparent", boxBd: l >= 1 ? "#9CB255" : "#454B30", boxFg: l >= 1 ? "#F6F4E4" : "#E1DEC0",
+hasNote: false, noteOpen: false,
+edit: () => this.setState({ edit: editFor(p) }),
+remove: () => { this.persist({ custom: custom.filter((q, j) => j !== selC) }); this.setState({ selC: null, edit: null }); },
+suggestMail: this.mail("Guideline cards: a practice to add", "Practice: " + p.title + "\n\nWhy it matters: " + (p.why || "") + "\nToday: " + (p.today || "") + "\nQuestion for reflection: " + (p.q || "") + "\nNext project: " + (p.next || "") + "\nWith others: " + (p.others || "") + "\n")
+};
+}
+const SHOW = 5;
+const expanded = S.expanded || {};
+const more = {};
+const shortList = (key, list) => {
+const isOpen = !!expanded[key];
+const short = list.filter((t, i) => i < SHOW || t.pressed === "true");
+const hidden = list.length - short.length;
+more[key] = {
+has: list.length > SHOW, open: isOpen,
+label: isOpen ? "Show fewer" : "Show " + hidden + " more",
+toggle: () => this.setState({ expanded: Object.assign({}, expanded, { [key]: !isOpen }) })
+};
+return isOpen ? list : short;
+};
+const E0 = S.edit || {};
+const setE = (k) => (e) => this.setState({ edit: Object.assign({}, S.edit || {}, { [k]: e.target.value }) });
+const ed = {
+title: E0.title || "", why: E0.why || "", today: E0.today || "", q: E0.q || "", next: E0.next || "", others: E0.others || "",
+onTitle: setE("title"), onWhy: setE("why"), onToday: setE("today"), onQ: setE("q"), onNext: setE("next"), onOthers: setE("others"),
+save: (e) => {
+if (e && e.preventDefault) e.preventDefault();
+if (selC === null) return;
+const v = S.edit || {};
+const title = (v.title || "").trim() || custom[selC].title;
+updC(selC, { title, why: (v.why || "").trim(), today: (v.today || "").trim(), q: (v.q || "").trim(), next: (v.next || "").trim(), others: (v.others || "").trim() });
+this.setState({ edit: null });
+},
+cancel: () => this.setState({ edit: null })
+};
+const fb = (r) => this.mail("Guideline cards feedback: " + r, "Rating: " + r + "\n" + (S.fbText ? "\n" + S.fbText + "\n" : ""));
+return {
+research: shortList("g1", tiles.filter((t, i) => all[i].part === 1)),
+role: shortList("g2", tiles.filter((t, i) => all[i].part === 2)),
+always: shortList("g3", tiles.filter((t, i) => all[i].part === 3)),
+more,
+cur, ed, mv, cf, prof, allProfiles: profiles,
+customList: shortList("gc", customList),
+addOpen: S.addOpen,
+toggleAdd: () => this.setState({ addOpen: !S.addOpen }),
+draftTitle: S.draftTitle, draftText: S.draftText, draftNote: S.draftNote,
+onTitle: (e) => this.setState({ draftTitle: e.target.value }),
+onText: (e) => this.setState({ draftText: e.target.value }),
+onNote: (e) => this.setState({ draftNote: e.target.value }),
+plant: () => {
+const title = (S.draftTitle || "").trim();
+if (!title) return;
+const p = { title, today: (S.draftText || "").trim(), why: "", q: "", next: "", others: "", t: now, l: 0, lt: 0 };
+this.persist({ custom: custom.concat([p]) });
+this.setState({ addOpen: false, draftTitle: "", draftText: "", selC: custom.length, edit: editFor(p) });
+},
+tendedLabel: tendedN === 0 && wiltN === 0 ? "No practices recorded yet" : tendedN + (tendedN === 1 ? " practice maintained" : " practices maintained"),
+hasWilting: wiltN > 0,
+wiltingLabel: wiltN + (wiltN === 1 ? " needs review" : " need review"),
+nudge: grow === 0 ? "Record practices you already follow. Each card has three levels: a first step, a project-level step, and a step taken with others." : wiltN > 0 ? "Practices that are not maintained fade. Review the faded cards to confirm whether they are still current." : "There is no end point: practices that are not maintained will fade.",
+hasStrong: freshPts >= 4 && sorted[0].share > weakG.share,
+strong: sorted[0].label, weak: weakG.label,
+hasSuggest: sIdx >= 0,
+suggestLabel: sIdx < 0 ? "" : (tendFirst ? "Review: " : "Suggested next: ") + all[sIdx].activity,
+goSuggest: () => { if (sIdx >= 0) this.setState({ sel: sIdx, selC: null, edit: null }); },
+meadowLabel: grow === 0 ? "No practices recorded yet." : wiltN > 0 ? "Some practices need review." : this.stage(grow, [[1, "First green shoots."], [2, "The sun comes out."], [4, "A pond appears."], [7, "Butterflies arrive."], [12, "Trees are taking root."], [15, "Bees and birds move in."], [20, "Busy with life."], [24, "Growing taller."], [70, "Lush, and still growing."]]),
+togglePreview: () => this.setState({ offset: S.offset ? 0 : SEASON + 24 * 3600 * 1000 }),
+previewLabel: S.offset ? "← Return to the present" : "Preview: six months without review",
+reset: () => this.persist({ done: {}, notes: {}, custom: [] }),
+fbText: S.fbText,
+onFb: (e) => this.setState({ fbText: e.target.value }),
+fbYes: fb("Useful"), fbSome: fb("Somewhat"), fbNo: fb("Not really"),
+nextLabel: all[n].activity,
+next: () => this.setState({ sel: n, selC: null, edit: null })
+};
+}
+}
+
+/* ---------- rendering ---------- */
+var pending = false;
+function scheduleRender() { if (pending) return; pending = true; requestAnimationFrame(function () { pending = false; render(); }); }
+
+function dots(t) {
+  return '<svg width="30" height="10" viewBox="0 0 30 10" role="img" aria-label="' + esc(t.lvlLabel) + '"><circle cx="5" cy="5" r="3.5" fill="' + t.d1 + '" stroke="' + t.num + '"></circle><circle cx="15" cy="5" r="3.5" fill="' + t.d2 + '" stroke="' + t.num + '"></circle><circle cx="25" cy="5" r="3.5" fill="' + t.d3 + '" stroke="' + t.num + '"></circle></svg>';
+}
+function lockIcon(t) {
+  return '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="' + t.num + '" stroke-width="2" stroke-linecap="round" role="img" aria-label="locked"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>';
+}
+function tileHTML(t, custom) {
+  var lead = custom
+    ? '<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7" fill="#9CB255" stroke="#1D2116" stroke-width="1.5" opacity="' + t.op + '"></circle></svg>'
+    : '<span class="mono" style="font-size:11px;color:' + t.num + '">' + esc(t.id) + '</span>';
+  var border = custom ? '1px dashed ' + t.bd : '1px solid ' + t.bd;
+  return '<button type="button" class="pick" aria-pressed="' + t.pressed + '" onclick="__h(' + h(t.pick) + ')" style="background:' + t.bg + ';color:' + t.fg + ';border:' + border + '">' + lead +
+    '<span style="flex:1 1 auto">' + esc(t.activity) + '</span>' + (t.done ? dots(t) : "") + (t.locked ? lockIcon(t) : "") + '</button>';
+}
+function moreBtn(m) {
+  if (!m || !m.has) return "";
+  return '<button type="button" class="pick more" aria-expanded="' + (m.open ? "true" : "false") + '" onclick="__h(' + h(m.toggle) + ')">' + esc(m.label) + '</button>';
+}
+function group(label, list, m, custom) {
+  return '<div class="grp"><p class="lab">' + label + '</p>' + list.map(function (t) { return tileHTML(t, custom); }).join("") + moreBtn(m) + '</div>';
+}
+
+function renderNav(v) {
+  var html = group("Research activities", v.research, v.more.g1) +
+    group("Roles in the field", v.role, v.more.g2) +
+    group("Across all work", v.always, v.more.g3);
+  html += '<div class="grp"><p class="lab">Your own practices</p>' + v.customList.map(function (t) { return tileHTML(t, true); }).join("") + moreBtn(v.more.gc) +
+    '<button type="button" class="pick add" aria-expanded="' + (v.addOpen ? "true" : "false") + '" onclick="__h(' + h(v.toggleAdd) + ')"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>Add a practice</button>';
+  if (v.addOpen) {
+    html += '<div class="box"><label class="fld">Practice<input class="inp" type="text" value="' + esc(v.draftTitle) + '" oninput="__in(' + h(v.onTitle) + ',event)" placeholder="e.g. Running a lab reading group on language politics"></label>' +
+      '<label class="fld">Description <span class="opt">(optional)</span><textarea class="inp" rows="3" oninput="__in(' + h(v.onText) + ',event)">' + esc(v.draftText) + '</textarea></label>' +
+      '<button type="button" class="nav dark" onclick="__h(' + h(v.plant) + ')">Add and create a card</button></div>';
+  }
+  html += '</div>';
+  document.getElementById("nav").innerHTML = html;
+}
+
+function check(checked, disabled, fnIdx, label, big) {
+  return '<input type="checkbox"' + (checked ? " checked" : "") + (disabled ? " disabled" : "") + ' onchange="__h(' + fnIdx + ')"' + (label ? ' aria-label="' + label + '"' : "") + ' style="' + (big ? "width:22px;height:22px;margin:0;accent-color:#9CB255" : "flex:0 0 auto;width:20px;height:20px;margin:1px 0 0;accent-color:#4B6B23") + ';cursor:pointer">';
+}
+
+function renderCard(v) {
+  var c = v.cur, ed = v.ed, html = "";
+  if (c.stale) {
+    html += '<div class="banner"><p><b>Review needed.</b> This practice was recorded more than six months ago. Is it still part of your work?</p>' +
+      '<button type="button" class="nav green" onclick="__h(' + h(c.renew) + ')">Yes, continuing</button>' +
+      '<button type="button" class="nav ghost" onclick="__h(' + h(c.lapse) + ')">No longer</button></div>';
+  }
+  if (c.editing) {
+    html += '<form class="editf" onsubmit="__h(' + h(ed.save) + ',event)"><p class="mono small">Your practice · editable at any time</p>' +
+      '<label class="fld b">Practice<input class="inp ttl" type="text" value="' + esc(ed.title) + '" oninput="__in(' + h(ed.onTitle) + ',event)"></label>' +
+      '<label class="fld b">Why it matters<textarea class="inp" rows="2" placeholder="What goes wrong when nobody does this?" oninput="__in(' + h(ed.onWhy) + ',event)">' + esc(ed.why) + '</textarea></label>' +
+      '<label class="fld b">First step<textarea class="inp" rows="2" placeholder="A first step that takes minutes" oninput="__in(' + h(ed.onToday) + ',event)">' + esc(ed.today) + '</textarea></label>' +
+      '<label class="fld b">Question for reflection<input class="inp" type="text" placeholder="A question worth sitting with" value="' + esc(ed.q) + '" oninput="__in(' + h(ed.onQ) + ',event)"></label>' +
+      '<div class="two"><label class="fld b">Next project<textarea class="inp" rows="2" placeholder="How it becomes part of a project" oninput="__in(' + h(ed.onNext) + ',event)">' + esc(ed.next) + '</textarea></label>' +
+      '<label class="fld b">With others<textarea class="inp" rows="2" placeholder="How it spreads beyond you" oninput="__in(' + h(ed.onOthers) + ',event)">' + esc(ed.others) + '</textarea></label></div>' +
+      '<div class="btns"><button type="submit" class="nav dark">Save card</button><button type="button" class="nav ghost" onclick="__h(' + h(ed.cancel) + ')">Cancel</button></div></form>';
+    document.getElementById("card").innerHTML = html;
+    return;
+  }
+  html += '<div class="head"><p class="mono small">' + esc(c.id) + ' · ' + esc(c.activity) + '</p><h2>' + esc(c.title) + '</h2><p class="why">' + esc(c.why) + '</p></div>';
+  html += '<div class="today"><p class="mono" style="margin:0;font-size:12px;color:#9CB255">First step</p><p class="todayt">' + esc(c.today) + '</p>';
+  if (c.locked) {
+    html += '<div class="lock"><span>Available once the first step is complete on <b>' + esc(c.lockName) + '</b>. ' + esc(c.lockWhy) + '</span><button type="button" class="nav lime" onclick="__h(' + h(c.goLock) + ')">Go there →</button></div>';
+  }
+  html += '<label class="done" style="border-color:' + c.boxBd + ';background:' + c.boxBg + ';color:' + c.boxFg + ';opacity:' + c.op1 + '">' + check(c.c1, c.dis1, h(c.t1), "", true) + esc(c.doneLabel) + '</label></div>';
+  html += '<div class="cols"><div class="c1"><p class="lab">Question for reflection</p><p class="q">' + esc(c.q) + '</p></div>' +
+    '<div class="c2"><p class="lab" style="margin-bottom:0">Further steps</p>' +
+    '<label class="later" style="opacity:' + c.op2 + '">' + check(c.c2, c.dis2, h(c.t2), "Done in a project") + '<b>Next project</b><span>' + esc(c.next) + '</span></label>' +
+    '<label class="later" style="opacity:' + c.op3 + '">' + check(c.c3, c.dis3, h(c.t3), "Done with others") + '<b>With others</b><span>' + esc(c.others) + '</span></label>' +
+    '<p class="hint">' + esc(c.hint) + '</p></div></div>';
+  if (c.builtin) {
+    html += '<div class="alt"><div class="altrow"><p>If this practice does not fit your context, record the alternative you follow. It counts as a practice in its own right.</p>' +
+      '<button type="button" class="nav ghost" aria-expanded="' + (c.noteOpen ? "true" : "false") + '" onclick="__h(' + h(c.toggleNote) + ')">' + esc(c.noteBtn) + '</button></div>';
+    if (c.hasNote) {
+      html += '<div class="altdone" style="background:' + c.noteBg + '"><label>' + check(c.noteDone, false, h(c.toggleNoteDone)) + '<span><b>Alternative practice adopted:</b> <i>' + esc(c.noteText) + '</i></span></label><p>' + esc(c.noteStatus) + '</p></div>';
+    }
+    if (c.noteOpen) {
+      html += '<div class="altform"><label class="fld b">Describe your context and the alternative you follow<textarea class="inp" rows="3" oninput="__in(' + h(v.onNote) + ',event)">' + esc(v.draftNote) + '</textarea></label>' +
+        '<div class="btns"><button type="button" class="nav dark" onclick="__h(' + h(c.saveNote) + ')">Save</button><a class="nav outline" href="#" onclick="this.href=__mail(\'cur.noteMail\')">Send to the author →</a></div></div>';
+    }
+    html += '</div>';
+    html += '<div class="foot"><p class="meta">Analysis: <b>' + esc(c.mech) + '</b> · ' + esc(c.inj) + '<br>' +
+      '<span class="tags"><span class="mono chip" style="border:1px solid ' + c.eqBd + ';background:' + c.eqBg + ';color:' + c.eqFg + '">EQUATE · ' + esc(c.eqDim) + '</span><span>' + esc(c.eqNote) + '</span></span><br>' +
+      '<span class="mono chip" style="border:1px solid ' + c.evBd + ';background:' + c.evBg + ';color:#1D2116;margin:6px 6px 2px 0">' + esc(c.ev) + '</span>Example: ' + esc(c.field) + '</p>' +
+      '<button type="button" class="nav dark" onclick="__h(' + h(v.next) + ')">Next: ' + esc(v.nextLabel) + ' →</button></div>';
+    if (c.hasRefs) {
+      html += '<details class="refs"><summary class="mono">Sources (' + c.refCount + ')</summary><ol>' + c.refs.map(function (r) {
+        return '<li><a href="' + esc(r.url) + '" target="_blank" rel="noopener noreferrer">' + esc(r.label) + '</a></li>';
+      }).join("") + '</ol></details>';
+    }
+  } else {
+    html += '<div class="foot custom"><p class="meta" style="flex:1 1 100%">A practice you added. You can propose it for inclusion in the guidelines.</p>' +
+      '<a class="nav green" href="#" onclick="this.href=__mail(\'cur.suggestMail\')">Propose to the author →</a>' +
+      '<button type="button" class="nav ghost" onclick="__h(' + h(c.edit) + ')">Edit card</button>' +
+      '<button type="button" class="nav ghost warn" onclick="__h(' + h(c.remove) + ')">Remove</button></div>';
+  }
+  document.getElementById("card").innerHTML = html;
+}
+
+function renderAside(v) {
+  document.getElementById("status").innerHTML =
+    '<p class="lab" style="margin:0">Your meadow</p><p class="tended">' + esc(v.tendedLabel) + '</p>' +
+    (v.hasWilting ? '<p class="wilt">' + esc(v.wiltingLabel) + '</p>' : "") +
+    '<p class="nudge">' + esc(v.nudge) + '</p>';
+  Object.keys(v.mv).forEach(function (k) {
+    var n = k.slice(1), el = document.getElementById("m" + n);
+    if (!el) return;
+    if (k[0] === "e") el.style.opacity = v.mv[k]; else el.style.transform = "scale(" + v.mv[k] + ")";
+  });
+  for (var i = 1; i <= 6; i++) {
+    var el = document.getElementById("c" + i);
+    if (el) { el.style.opacity = v.cf["o" + i]; el.style.transform = "scale(" + v.cf["s" + i] + ")"; }
+  }
+  document.getElementById("meadow").setAttribute("aria-label", v.meadowLabel);
+  document.getElementById("mcap").textContent = v.meadowLabel;
+  var pv = document.getElementById("preview");
+  pv.textContent = v.previewLabel;
+  pv.onclick = v.togglePreview;
+  var p = v.prof, html = '<p class="mono" style="margin:0;font-size:11px;color:#9CB255">Current profile</p>' +
+    '<div class="pname"><h3>' + esc(p.name) + '</h3><span class="mono">' + esc(p.short) + '</span></div><p class="ptext">' + esc(p.text) + '</p>';
+  if (v.hasStrong) html += '<p class="pstrong">Strongest: <b>' + esc(v.strong) + '</b>. Room to grow: <b>' + esc(v.weak) + '</b>.</p>';
+  if (v.hasSuggest) html += '<button type="button" class="nav lime" style="text-align:left;line-height:1.3;padding:10px 16px" onclick="__h(' + h(v.goSuggest) + ')">' + esc(v.suggestLabel) + ' →</button>';
+  html += '<details class="pdet"><summary>How profiles work</summary><p>Profiles describe current practice, not a rank. Practices that are not maintained fade, and the profile changes with them.</p><ul>' +
+    v.allProfiles.map(function (q) { return '<li><b>' + esc(q.name) + '</b>: ' + esc(q.short) + '</li>'; }).join("") + '</ul></details>';
+  document.getElementById("profile").innerHTML = html;
+  document.getElementById("reset").onclick = v.reset;
+}
+
+function render() {
+  HN = [];
+  var v = APP.renderVals();
+  renderNav(v);
+  renderCard(v);
+  renderAside(v);
+}
+
+/* feedback links read the comment box at click time */
+document.getElementById("fb").addEventListener("input", function (e) { TYPING = true; APP.state.fbText = e.target.value; TYPING = false; });
+Array.prototype.forEach.call(document.querySelectorAll("[data-fb]"), function (a) {
+  a.addEventListener("click", function () { a.href = __mail(a.getAttribute("data-fb")); });
+});
+
+var APP = new Component({ contactEmail: "hmc78@cam.ac.uk" });
+render();
+APP.componentDidMount();
+
+/* on phones, jump to the card after choosing a topic */
+document.getElementById("nav").addEventListener("click", function (e) {
+  var b = e.target.closest(".pick");
+  if (!b || b.classList.contains("more") || b.classList.contains("add") || window.innerWidth > 720) return;
+  setTimeout(function () { document.getElementById("card").scrollIntoView({ behavior: "smooth", block: "start" }); }, 60);
+});
+
+</script>
+</body>
+</html>
