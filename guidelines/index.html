@@ -108,6 +108,116 @@ aside{flex:1 1 300px;min-width:0;max-width:350px;display:flex;flex-direction:col
  .later{flex-wrap:wrap}.later b{flex-basis:auto}
  .fbs{padding:22px 18px}
 }
+/* project bar */
+.pbar{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;padding:14px 18px;border:1px solid #CBC79E;border-radius:4px;background:#F6F4E4}
+.psel{display:flex;align-items:center;gap:10px}
+.psel select{width:auto;min-width:200px;max-width:340px;min-height:44px;font-weight:600}
+.pinfo{margin:0;font-size:14px;color:#4F5B26;flex:1 1 auto}
+.pbtns{display:flex;flex-wrap:wrap;gap:8px}
+.pbtns .nav{font-size:12px;min-height:40px;padding:0 14px}
+/* statement */
+.stm{align-items:center}
+.sh{margin:0;font-family:Fraunces,serif;font-weight:600;font-size:26px;line-height:1.2}
+.st{margin:0;font-size:15px;line-height:1.55;color:#454B30}
+.sbtns{display:flex;flex-wrap:wrap;gap:10px}
+.nav[disabled]{opacity:.45;cursor:not-allowed}
+/* glossary terms */
+.term{text-decoration:underline dotted #4B6B23 1.5px;text-underline-offset:3px;cursor:help;border-radius:2px}
+.today .term{text-decoration-color:#9CB255}
+.term:focus{outline:2px solid #9CB255;outline-offset:1px}
+#tip{position:absolute;z-index:60;background:#1D2116;color:#E1DEC0;border-radius:4px;padding:14px 16px;font-size:14px;line-height:1.5;box-shadow:0 8px 24px rgba(29,33,22,.25);box-sizing:border-box}
+#tip p{margin:0 0 6px}#tip .tt{font-family:Fraunces,serif;font-weight:600;font-size:17px;color:#F0EEDB}
+#tip .ts{margin:0;font-size:12px;color:#C6C6A6}#tip a{color:#9CB255}
+.gloss summary{cursor:pointer;min-height:36px;display:flex;align-items:center}
+.gloss dl{margin:10px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px 32px}
+.gloss dt{font-weight:600;font-size:15px}.gloss dd{margin:2px 0 0;font-size:14px;line-height:1.55;color:#454B30}
+/* dialogs */
+body.modal-open{overflow:hidden}
+.ov{position:fixed;inset:0;z-index:50;background:rgba(29,33,22,.55);display:flex;align-items:flex-start;justify-content:center;overflow-y:auto;padding:40px 16px}
+.dlg{position:relative;width:100%;max-width:640px;background:#F0EEDB;border-radius:6px;padding:32px;display:flex;flex-direction:column;gap:16px;box-sizing:border-box;box-shadow:0 20px 50px rgba(29,33,22,.3)}
+.dlg.wide{max-width:980px}
+.x{position:absolute;top:12px;right:12px;width:44px;height:44px;border:0;background:transparent;font-size:28px;line-height:1;color:#454B30;cursor:pointer;border-radius:4px}
+.x:hover{background:#E1DEC0}
+.mh{margin:0;font-family:Fraunces,serif;font-weight:600;font-size:30px;line-height:1.15;outline:none}
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
+.steps li{display:flex;gap:14px;align-items:flex-start}
+.steps .sn{flex:0 0 32px;height:32px;border-radius:50%;background:#1D2116;color:#9CB255;display:flex;align-items:center;justify-content:center;font-family:'Space Mono',monospace;font-size:14px}
+.steps b{font-size:16px}.steps p{margin:2px 0 0;font-size:15px;line-height:1.5;color:#454B30}
+.mnote{margin:0;font-size:13px;line-height:1.5;color:#4F5B26}
+.err{margin:0;font-size:14px;color:#7A3307;font-weight:500}
+.presets{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}
+.preset{display:flex;flex-direction:column;gap:4px;text-align:left;padding:12px 14px;border:1px solid #CBC79E;border-radius:4px;background:#F6F4E4;color:#1D2116;cursor:pointer;font:inherit}
+.preset b{font-size:15px;font-weight:600}.preset span{font-size:13px;line-height:1.4;color:#454B30}
+.preset:hover{border-color:#4B6B23}
+.preset[aria-pressed=true]{background:#1D2116;border-color:#1D2116}.preset[aria-pressed=true] b{color:#F0EEDB}.preset[aria-pressed=true] span{color:#C6C6A6}
+.pickhead{display:flex;flex-direction:column;gap:4px;margin-top:6px}
+.pickgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px 20px}
+.pickgrid fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.pc{display:flex;align-items:center;gap:10px;min-height:36px;font-size:14px;cursor:pointer}
+.pc input{width:18px;height:18px;margin:0;accent-color:#4B6B23}
+.pc .mono{font-size:10px;color:#4B6B23}.pc em{font-style:normal;font-family:'Space Mono',monospace;font-size:10px;text-transform:uppercase;color:#4F5B26}
+.pc.core{cursor:default}
+.toast{margin:0;font-size:14px;font-weight:600;color:#4B6B23}
+.snapbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 16px;border-radius:4px;background:#E1DEC0;margin-right:40px}
+.snapbar p{margin:0;flex:1 1 260px;font-size:14px;line-height:1.5}
+/* report */
+.rep{display:flex;flex-direction:column;gap:14px}
+.rmeta{margin:0;font-size:13px;color:#4F5B26}
+.rstats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.rstats div{background:#F6F4E4;border:1px solid #CBC79E;border-radius:4px;padding:12px 14px;display:flex;flex-direction:column;gap:2px}
+.rstats b{font-family:Fraunces,serif;font-size:26px;font-weight:600}.rstats span{font-size:12px;line-height:1.35;color:#454B30}
+.rnote{margin:0;font-size:13px;line-height:1.55;color:#454B30}
+.rtab{width:100%;border-collapse:collapse;font-size:13px;line-height:1.45}
+.rtab th{text-align:left;font-family:'Space Mono',monospace;font-weight:400;text-transform:uppercase;letter-spacing:.06em;font-size:10px;color:#4B6B23;border-bottom:2px solid #1D2116;padding:6px 8px}
+.rtab td{vertical-align:top;border-bottom:1px solid #CBC79E;padding:10px 8px}
+.rtab td:first-child{width:18%}.rtab td:last-child{width:20%}
+.rtab .mono{font-size:10px;color:#4B6B23}
+.rt{font-family:Fraunces,serif;font-weight:600;font-size:15px}
+.crit{margin:6px 0 0;padding-left:0;list-style:none;display:flex;flex-direction:column;gap:3px;color:#454B30}
+.crit li{padding-left:20px;position:relative}.crit li::before{content:"○";position:absolute;left:0;color:#CBC79E}
+.crit li.y{color:#1D2116}.crit li.y::before{content:"✓";color:#4B6B23;font-weight:700}
+.ralt{margin:6px 0 0;color:#1D2116}
+.rs{font-weight:600;color:#4B6B23}.rs.stale{color:#7A3307}.rs.none{font-weight:400;color:#4F5B26}.rd{font-size:12px;color:#4F5B26}
+.rh{margin:8px 0 0;font-family:Fraunces,serif;font-size:19px}
+.rcite{margin:6px 0 0;font-size:12px;color:#4F5B26;border-top:1px dashed #CBC79E;padding-top:10px}
+@media (max-width:720px){
+ .dlg{padding:24px 18px}.mh{font-size:25px}
+ .rstats{grid-template-columns:repeat(2,1fr)}
+ .rtab td:first-child,.rtab td:last-child{width:auto}
+ .rtab thead{display:none}.rtab tr,.rtab td{display:block}.rtab td{border-bottom:0;padding:4px 0}.rtab tr{border-bottom:1px solid #CBC79E;padding:8px 0}
+ .psel{flex:1 1 100%}.psel select{flex:1;min-width:0;max-width:none}
+ .snapbar{margin-right:36px}
+}
+@media print{
+ body{background:#fff}
+ body.modal-open{overflow:visible}
+ body.modal-open .page,#tip,.noprint,.x{display:none!important}
+ .ov{position:static;background:none;padding:0;display:block;overflow:visible}
+ .dlg{box-shadow:none;max-width:none;padding:0;background:#fff}
+ .rstats div{background:#fff}
+ .rtab tr{break-inside:avoid}
+ a{color:#1D2116}
+}
+@media print{
+ .rstats{grid-template-columns:repeat(4,1fr)!important}
+ .rtab thead{display:table-header-group!important}.rtab tr{display:table-row!important;padding:0}
+ .rtab td{display:table-cell!important;border-bottom:1px solid #CBC79E!important;padding:8px 6px!important}
+ .rtab td:first-child{width:18%!important}.rtab td:last-child{width:20%!important}
+}
+.wd{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:500;color:#1D2116;margin-left:32px}
+.wd i{font-style:normal;font-weight:400;color:#4F5B26}
+.wd.dark{margin-left:0;color:#E1DEC0}.wd.dark i{color:#C6C6A6}
+.wd .inp{font-size:14px;padding:8px 10px}
+.rw{display:block;margin-top:3px;padding:4px 8px;background:#E6ECCF;border-radius:3px;color:#1D2116}
+.rleft{margin:0;padding-left:18px;font-size:13px;line-height:1.55;color:#454B30;columns:2 260px}
+.rdis{margin:4px 0 0;font-size:12px;line-height:1.5;color:#4F5B26;font-style:italic}
+.warn{margin:0;font-size:14px;line-height:1.5;padding:10px 12px;border-left:3px solid #7A3307;background:#F6F4E4;color:#1D2116}
+.whybox{border:1px solid #CBC79E;border-radius:4px;padding:0 14px;background:#F6F4E4}
+.whybox summary{cursor:pointer;min-height:44px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-weight:600;font-size:14px}
+.whybox summary span{font-weight:400;font-size:12px;color:#4F5B26}
+.whylist{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px 18px;padding:4px 0 14px}
+.whylist .fld{font-size:13px}
+@media print{.rw{background:#EEF2DE}}
 </style>
 </head>
 <body>
@@ -120,6 +230,7 @@ aside{flex:1 1 300px;min-width:0;max-width:350px;display:flex;flex-direction:col
 <p style="margin: 0; font-size: 17px; line-height: 1.65; color: #454B30">Language technologies serve only a small share of the world's roughly 7,000 languages, and the ways they are built can reproduce the inequalities they set out to address. These guidelines turn that critique into practice. They are organised by research activity: each card describes a problem, poses a question for reflection, and proposes steps at three levels of commitment, from the individual researcher to the project and the wider field.</p>
 <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4F5B26">The guidelines are not a checklist. Practices need to be sustained over time, and readers are invited to contest, adapt and extend them.</p>
 </header>
+<div id="pbar" class="pbar"></div>
 <div class="main">
 <nav id="nav" aria-label="What are you working on?"></nav>
 <article id="card" aria-live="polite"></article>
@@ -165,6 +276,7 @@ aside{flex:1 1 300px;min-width:0;max-width:350px;display:flex;flex-direction:col
 <button type="button" id="reset" class="nav" style="background:transparent;color:#4F5B26;border:1px solid #CBC79E;align-self:flex-start">Reset</button>
 </aside>
 </div>
+<section id="statement" class="fbs stm" aria-label="Practice statement"></section>
 <section aria-labelledby="about-h" style="display: flex; flex-direction: column; gap: 22px; padding-top: 8px; border-top: 1px solid #CBC79E">
 <div style="display: flex; flex-direction: column; gap: 6px">
 <p class="lab" style="margin: 0">About</p>
@@ -195,14 +307,15 @@ aside{flex:1 1 300px;min-width:0;max-width:350px;display:flex;flex-direction:col
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px">
 <h3 class="lab" style="margin: 0">Privacy</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #454B30">Ticks, alternatives and added practices are stored only in your browser. Nothing is collected or tracked. Emails to the author are sent only if you choose to send them.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #454B30">Projects, ticks, alternatives and added practices are stored only in your browser. Nothing is collected or tracked. A shared link carries a copy of one project inside the link itself and is not stored on a server. Emails to the author are sent only if you choose to send them.</p>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px">
 <h3 class="lab" style="margin: 0">Language</h3>
 <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #454B30">The guidelines are currently available only in English, which limits who can use them. Translations are welcome: please contact the author.</p>
 </div>
 </div>
-<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #4F5B26; padding: 14px 18px; border-radius: 4px; background: #E1DEC0">Version 0.1 (draft), November 2026 · Hannah M. Claus, Language Technology Lab, University of Cambridge · Cite as: Claus, H. M. (2026). <i>Global impact, for whom? Guidelines for socio-technical NLP practice</i>. Version 0.1. · Licence: CC BY 4.0 (proposed)</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #4F5B26; padding: 14px 18px; border-radius: 4px; background: #E1DEC0">Version 0.3 (draft), November 2026 · Hannah M. Claus, Language Technology Lab, University of Cambridge · Cite as: Claus, H. M. (2026). <i>Global impact, for whom? Guidelines for socio-technical NLP practice</i>. Version 0.3. · Licence: CC BY 4.0 (proposed)</p>
+<div id="glossary"></div>
 </section>
 <section class="fbs">
 <div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:8px">
@@ -220,6 +333,8 @@ aside{flex:1 1 300px;min-width:0;max-width:350px;display:flex;flex-direction:col
 </div>
 </section>
 </div></div>
+<div id="modal"></div>
+<div id="tip" role="tooltip" hidden></div>
 <script>
 /* ---------- runtime shim ---------- */
 var TYPING = false;
@@ -236,30 +351,15 @@ class DCLogic {
   setState(patch) { Object.assign(this.state, patch); if (!TYPING) scheduleRender(); }
 }
 
-
 class Component extends DCLogic {
 constructor(props) {
 super(props);
-this.state = { sel: 0, selC: null, edit: null, done: {}, notes: {}, custom: [], offset: 0, addOpen: false, draftTitle: "", draftText: "", noteOpenFor: null, draftNote: "", planted: null, fbText: "" };
+this.state = { sel: 0, selC: null, edit: null, done: {}, notes: {}, custom: [], offset: 0, addOpen: false, draftTitle: "", draftText: "", noteOpenFor: null, draftNote: "", planted: null, fbText: "", projects: [], active: null, modal: null, setup: null, snap: null, toast: "" };
 }
-componentDidMount() {
-try {
-const s = window.localStorage.getItem("ei-cards-v2");
-if (s) {
-const d = JSON.parse(s) || {};
-this.setState({ done: d.done || {}, notes: d.notes || {}, custom: d.custom || [] });
-} else {
-const old = JSON.parse(window.localStorage.getItem("ei-cards-done") || "{}") || {};
-const done = {};
-Object.keys(old).forEach((k) => { const l = Number(old[k]) || 0; if (l > 0) done[k] = { l, t: Date.now() }; });
-this.setState({ done });
-}
-} catch (e) {}
-}
+componentDidMount() { this.boot(); }
 persist(patch) {
-const next = Object.assign({ done: this.state.done, notes: this.state.notes, custom: this.state.custom }, patch);
 this.setState(patch);
-try { window.localStorage.setItem("ei-cards-v2", JSON.stringify({ done: next.done, notes: next.notes, custom: next.custom })); } catch (e) {}
+this.saveActive();
 }
 stage(n, steps) {
 let label = steps[0][1];
@@ -448,8 +548,11 @@ const SEASON = 182 * 24 * 3600 * 1000;
 const S = this.state;
 const now = Date.now() + S.offset;
 const raw = this.data();
-const all = [1, 2, 3].reduce((acc, p) => acc.concat(raw.filter((x) => x.part === p)), []).map((x, i) => Object.assign({}, x, { id: String(i).padStart(2, "0") }));
-const sel = S.sel;
+const full = [1, 2, 3].reduce((acc, p) => acc.concat(raw.filter((x) => x.part === p)), []).map((x, i) => Object.assign({}, x, { id: stableId(x.activity, i) }));
+const chosen = this.chosenSet();
+const all = chosen ? full.filter((x) => chosen[x.activity]) : full;
+const sel = Math.max(0, Math.min(S.sel || 0, all.length - 1));
+const inSel = (a) => all.some((x) => x.activity === a);
 const doneMap = S.done || {};
 const notes = S.notes || {};
 const custom = S.custom || [];
@@ -464,7 +567,7 @@ const prereq = {
 "Writing a grant": ["Starting a partnership", "You can't budget for community partners you haven't met."],
 "Releasing a system": ["Evaluating", "Know where it fails before you release it."]
 };
-const isLocked = (a) => !!prereq[a] && lvl(prereq[a][0]) < 1 && lvl(a) < 1;
+const isLocked = (a) => !!prereq[a] && inSel(prereq[a][0]) && lvl(prereq[a][0]) < 1 && lvl(a) < 1;
 let freshPts = 0, stalePts = 0, tendedN = 0, wiltN = 0;
 all.forEach((x) => {
 const L = lvl(x.activity);
@@ -492,10 +595,11 @@ const mv = {};
 const total = all.length * 3 + custom.length * 3;
 const rounds = Math.max(1, Math.ceil((total - E) / E));
 order.forEach((el, k) => {
-const born = grow >= k + 1;
+const f = Math.max(1, E / total);
+const born = grow * f >= k + 1 - 1e-9;
 let extra = 0;
 for (let m = 0; m < rounds; m++) { if (grow >= E + k + 1 + m * E) extra++; }
-mv["e" + el] = born ? (k + 1 <= freshPts ? 1 : 0.35) : 0;
+mv["e" + el] = born ? (k + 1 <= freshPts * f + 1e-9 ? 1 : 0.35) : 0;
 mv["s" + el] = born ? 0.62 + 0.38 * (extra / rounds) : 0.3;
 });
 const cf = {};
@@ -524,7 +628,7 @@ const c0 = all[sel];
 const a = c0.activity;
 const L = lvl(a);
 const locked = isLocked(a);
-const setL = (v) => this.persist({ done: Object.assign({}, doneMap, { [a]: { l: v, t: now } }) });
+const setL = (v) => { const dm = this.state.done || {}; this.persist({ done: Object.assign({}, dm, { [a]: Object.assign({}, dm[a] || {}, { l: v, t: now }) }) }); };
 const lockIdx = prereq[a] ? all.findIndex((x) => x.activity === prereq[a][0]) : -1;
 const hasNote = !!notes[a];
 const noteOpen = S.noteOpenFor === a;
@@ -573,9 +677,11 @@ if (txt) nn[a] = Object.assign({}, nObj, { text: txt, t: now }); else delete nn[
 this.persist({ notes: nn });
 this.setState({ noteOpenFor: null });
 },
+w: (entry(a) || {}).w || {},
+setW: (k) => (e) => { const dm = this.state.done || {}; const cur0 = dm[a] || {}; this.persist({ done: Object.assign({}, dm, { [a]: Object.assign({}, cur0, { w: Object.assign({}, cur0.w || {}, { [k]: e.target.value }) }) }) }); },
 noteMail: this.mail("Guideline cards: a different view on “" + a + "”", "Card: " + c0.title + "\n\n" + (S.draftNote || "") + "\n")
 });
-const updC = (i, patch) => this.persist({ custom: custom.map((q, j) => j === i ? Object.assign({}, q, patch) : q) });
+const updC = (i, patch) => this.persist({ custom: (this.state.custom || []).map((q, j) => j === i ? Object.assign({}, q, patch) : q) });
 const customList = custom.map((p, i) => {
 const on = selC === i;
 const l = cl(p);
@@ -610,6 +716,8 @@ hint: l === 0 ? "Begin with the first step; each level opens the next." : l === 
 doneLabel: l >= 1 ? "Part of my current practice" : "I have done this, or already do so",
 boxBg: l >= 1 ? "#4B6B23" : "transparent", boxBd: l >= 1 ? "#9CB255" : "#454B30", boxFg: l >= 1 ? "#F6F4E4" : "#E1DEC0",
 hasNote: false, noteOpen: false,
+w: p.w || {},
+setW: (k) => (e) => { const q = (this.state.custom || [])[selC] || {}; updC(selC, { w: Object.assign({}, q.w || {}, { [k]: e.target.value }) }); },
 edit: () => this.setState({ edit: editFor(p) }),
 remove: () => { this.persist({ custom: custom.filter((q, j) => j !== selC) }); this.setState({ selC: null, edit: null }); },
 suggestMail: this.mail("Guideline cards: a practice to add", "Practice: " + p.title + "\n\nWhy it matters: " + (p.why || "") + "\nToday: " + (p.today || "") + "\nQuestion for reflection: " + (p.q || "") + "\nNext project: " + (p.next || "") + "\nWith others: " + (p.others || "") + "\n")
@@ -687,6 +795,306 @@ next: () => this.setState({ sel: n, selC: null, edit: null })
 }
 }
 
+/* ---------- projects, presets, reports, sharing, glossary ---------- */
+var STORE = "ei-guide-v3";
+var VERSION = "0.3";
+/* Permanent card numbers, frozen at version 0.2. New cards get new numbers; existing numbers never change. */
+var CARD_IDS = {"Starting a project":"00","Checking what already exists":"01","Deciding whether to build":"02","Getting ethics approval":"03","Collecting data":"04","Asking for consent":"05","Annotating or cleaning data":"06","Hiring annotators":"07","Using translated or synthetic data":"08","Training a model":"09","Using a commercial LLM":"10","Evaluating":"11","Rolling it out":"12","Releasing a system":"13","Measuring impact":"14","Sharing data and code":"15","Writing a paper":"16","Wrapping up a project":"17","Starting a partnership":"18","Reviewing papers":"19","Teaching":"20","Sharing skills":"21","Writing a grant":"22","Presenting at a conference":"23","Partnering with industry":"24","Talking to policymakers":"25","Reflecting on my own position":"26","Working on my own language":"27","Choosing compute and model size":"28","Describing a language":"29","Choosing a variety or script":"30","Working with a mainly spoken language":"31","Hearing many voices":"32","Writing about the people I work with":"33","Thinking about misuse":"34"}
+;
+function stableId(activity, i) { return CARD_IDS[activity] || ("N" + String(i).padStart(2, "0")); }
+var CORE = ["Reflecting on my own position", "Describing a language", "Choosing compute and model size"];
+var PRESETS = [
+  { key: "dataset", name: "Building a dataset", text: "Collecting, annotating or releasing language data.",
+    cards: ["Starting a project", "Checking what already exists", "Getting ethics approval", "Collecting data", "Asking for consent", "Annotating or cleaning data", "Hiring annotators", "Using translated or synthetic data", "Sharing data and code", "Writing a paper", "Wrapping up a project", "Choosing a variety or script", "Hearing many voices", "Writing about the people I work with"] },
+  { key: "multilingual", name: "Multilingual model or benchmark", text: "Training or evaluating models across many languages.",
+    cards: ["Starting a project", "Checking what already exists", "Using translated or synthetic data", "Training a model", "Evaluating", "Releasing a system", "Sharing data and code", "Writing a paper", "Choosing a variety or script", "Hearing many voices", "Thinking about misuse"] },
+  { key: "llm", name: "Research using commercial LLMs", text: "Prompting, fine-tuning or evaluating models you access through an API.",
+    cards: ["Starting a project", "Checking what already exists", "Using a commercial LLM", "Using translated or synthetic data", "Evaluating", "Writing a paper", "Partnering with industry", "Thinking about misuse"] },
+  { key: "community", name: "Working with a specific language community", text: "A project built with speakers of one language or a few related ones.",
+    cards: ["Starting a project", "Starting a partnership", "Checking what already exists", "Deciding whether to build", "Getting ethics approval", "Collecting data", "Asking for consent", "Hiring annotators", "Evaluating", "Rolling it out", "Measuring impact", "Sharing data and code", "Writing a paper", "Wrapping up a project", "Sharing skills", "Writing a grant", "Working on my own language", "Choosing a variety or script", "Writing about the people I work with", "Thinking about misuse"] },
+  { key: "speech", name: "Speech technology", text: "Speech recognition, synthesis or spoken-language data.",
+    cards: ["Starting a project", "Checking what already exists", "Collecting data", "Asking for consent", "Annotating or cleaning data", "Training a model", "Evaluating", "Releasing a system", "Working with a mainly spoken language", "Choosing a variety or script", "Hearing many voices", "Thinking about misuse"] },
+  { key: "roles", name: "Teaching, reviewing and funding", text: "Your roles in the field rather than a single project.",
+    cards: ["Reviewing papers", "Teaching", "Sharing skills", "Writing a grant", "Presenting at a conference", "Partnering with industry", "Talking to policymakers"] },
+  { key: "all", name: "Just exploring", text: "All 35 cards. You can narrow them down later.", cards: null }
+];
+
+var GLOSSARY = [
+  { term: "Epistemic injustice", re: /(?<!beyond )epistemic injustice/i, def: "A wrong done to someone in their capacity as a knower: when their knowledge is doubted, ignored, or left without the words to express it.", src: ["Fricker (2007). Epistemic Injustice: Power and the Ethics of Knowing. Oxford University Press.", "https://doi.org/10.1093/acprof:oso/9780198237907.001.0001"] },
+  { term: "Testimonial injustice", re: /testimonial injustice/i, def: "A speaker is believed less than they should be because of prejudice about who they are, for example their accent, language or origin.", src: ["Fricker (2007). Epistemic Injustice. Oxford University Press.", "https://doi.org/10.1093/acprof:oso/9780198237907.001.0001"] },
+  { term: "Hermeneutical injustice", re: /hermeneutical injustice/i, def: "People lack shared concepts for making sense of their own experience, because they were excluded from the places where such concepts are made. In NLP, this happens when categories and labels are designed without speakers.", src: ["Fricker (2007). Epistemic Injustice. Oxford University Press.", "https://doi.org/10.1093/acprof:oso/9780198237907.001.0001"] },
+  { term: "Contributory injustice", re: /contributory injustice/i, def: "A group has developed its own concepts for its experience, but others ignore them and keep using concepts that misrepresent it.", src: ["Dotson (2012). A Cautionary Tale: On Limiting Epistemic Oppression. Frontiers 33(1).", "https://doi.org/10.5250/fronjwomestud.33.1.0024"] },
+  { term: "Epistemic exploitation", re: /epistemic exploitation/i, def: "Marginalised people are expected to do unpaid and unacknowledged work explaining their situation or their knowledge to others.", src: ["Berenstain (2016). Epistemic Exploitation. Ergo.", "https://philarchive.org/archive/NOREE-2"] },
+  { term: "Participatory injustice", re: /participatory injustice/i, def: "People are kept from taking part in inquiry itself, such as asking questions and shaping the research, and are treated only as sources of information.", src: ["Hookway (2010). Some Varieties of Epistemic Injustice: Reflections on Fricker. Episteme 7(2).", "https://doi.org/10.3366/epi.2010.0005"] },
+  { term: "Extraction", re: /\bextraction\b/i, def: "One of the three mechanisms used in these guidelines: data, knowledge or labour is taken from a community while the benefits, such as papers, models or revenue, go elsewhere.", src: null },
+  { term: "Imposition", re: /\bimposition\b/i, def: "One of the three mechanisms used in these guidelines: outside priorities, categories or standards are applied to a language and its speakers, for example a benchmark's notion of quality or a standard spelling.", src: null },
+  { term: "Dependency", re: /\bdependency\b/i, def: "One of the three mechanisms used in these guidelines: a community comes to rely on tools, infrastructure or funding that it does not control and cannot maintain.", src: null },
+  { term: "Data sovereignty", re: /data sovereignty/i, def: "The right of a people, particularly Indigenous peoples, to govern how data about them, their lands and their languages is collected, stored and used.", src: ["Carroll et al. (2020). The CARE Principles for Indigenous Data Governance. Data Science Journal.", "https://doi.org/10.5334/dsj-2020-043"] },
+  { term: "CARE principles", re: /\bCARE\b/, def: "Collective benefit, Authority to control, Responsibility and Ethics: principles for Indigenous data governance, designed to complement FAIR.", src: ["Carroll et al. (2020). The CARE Principles for Indigenous Data Governance. Data Science Journal.", "https://doi.org/10.5334/dsj-2020-043"] },
+  { term: "FAIR principles", re: /\bFAIR\b/, def: "Findable, Accessible, Interoperable, Reusable: principles for making research data reusable. They describe how data can be shared, not whether it should be.", src: ["Wilkinson et al. (2016). The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data.", "https://doi.org/10.1038/sdata.2016.18"] },
+  { term: "Low-resource", re: /low-resource/i, def: "A common label for languages with little digital text or few tools. It describes a language by what the field lacks, and papers use it for very different situations.", src: ["Nigatu et al. (2024). The Zeno's Paradox of ‘Low-Resource’ Languages. EMNLP.", "https://aclanthology.org/2024.emnlp-main.983"] },
+  { term: "Positionality", re: /\bpositionality\b/i, def: "How a researcher's background, identity and relationships shape the questions they ask and the data and models they build.", src: ["Santy et al. (2023). NLPositionality. ACL.", "https://aclanthology.org/2023.acl-long.505"] },
+  { term: "Standard variety", re: /standard variety/i, def: "The variety of a language promoted by schools, publishing and states as ‘correct’. Building only for it can sideline speakers of other varieties.", src: null },
+  { term: "Dialect", re: /\bdialects?\b/i, def: "A regional or social variety of a language. Whether something counts as a language or a dialect is often decided by politics rather than by linguistic criteria.", src: null },
+  { term: "Benchmark", re: /\bbenchmarks?\b/i, def: "A fixed test set used to compare systems. Whatever it measures tends to become the field's working definition of progress.", src: null },
+  { term: "Model card", re: /\bmodel cards?\b/i, def: "A short document released with a model that reports what it was built for, how it performs for different groups, and where it should not be used.", src: ["Mitchell et al. (2019). Model Cards for Model Reporting. FAccT.", "https://doi.org/10.1145/3287560.3287596"] },
+  { term: "TCPS 2", re: /TCPS 2/, def: "Canada's national research ethics policy. Chapter 9 sets out how research involving First Nations, Inuit and Métis peoples must engage the communities concerned.", src: ["TCPS 2 (2022), Chapter 9.", "https://ethics.gc.ca/eng/tcps2-eptc2_2022_chapter9-chapitre9.html"] },
+  { term: "Tokeniser", re: /\btokeni[sz]ers?\b/i, def: "The component that splits text into the units a model processes. Many languages are split into far more units than English for the same content, which raises cost and can lower quality.", src: ["Petrov et al. (2023). Language Model Tokenizers Introduce Unfairness Between Languages. NeurIPS.", "https://proceedings.neurips.cc/paper_files/paper/2023/hash/74bb24dca8334adce292883b4b651eda-Abstract.html"] }
+];
+
+var P = Component.prototype;
+
+P.fullCards = function () {
+  var raw = this.data();
+  return [1, 2, 3].reduce(function (acc, p) { return acc.concat(raw.filter(function (x) { return x.part === p; })); }, [])
+    .map(function (x, i) { return Object.assign({}, x, { id: stableId(x.activity, i) }); });
+};
+P.activeProject = function () {
+  var S = this.state;
+  return (S.projects || []).find(function (p) { return p.id === S.active; }) || null;
+};
+P.chosenSet = function () {
+  var p = this.activeProject();
+  if (!p || !p.cards) return null;
+  var o = {};
+  p.cards.concat(CORE).forEach(function (a) { o[a] = true; });
+  return o;
+};
+P.newId = function () { return "p" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); };
+P.writeStore = function (projects, active) {
+  try { window.localStorage.setItem(STORE, JSON.stringify({ v: 3, active: active, projects: projects })); } catch (e) {}
+};
+P.saveActive = function () {
+  var S = this.state;
+  var projects = (S.projects || []).map(function (p) {
+    return p.id === S.active ? Object.assign({}, p, { done: S.done, notes: S.notes, custom: S.custom }) : p;
+  });
+  this.state.projects = projects;
+  this.writeStore(projects, S.active);
+};
+P.boot = function () {
+  var projects = [], active = null, fresh = true;
+  try {
+    var s = window.localStorage.getItem(STORE);
+    if (s) {
+      var d = JSON.parse(s) || {};
+      projects = d.projects || [];
+      active = d.active;
+      fresh = projects.length === 0;
+    } else {
+      var v2 = window.localStorage.getItem("ei-cards-v2");
+      if (v2) {
+        var o = JSON.parse(v2) || {};
+        projects = [{ id: this.newId(), name: "General practice", preset: "all", cards: null, created: Date.now(), done: o.done || {}, notes: o.notes || {}, custom: o.custom || [] }];
+        active = projects[0].id;
+        fresh = false;
+        this.writeStore(projects, active);
+      }
+    }
+  } catch (e) {}
+  if (!projects.some(function (p) { return p.id === active; }) && projects.length) active = projects[0].id;
+  var cur = projects.find(function (p) { return p.id === active; }) || {};
+  var patch = { projects: projects, active: active, done: cur.done || {}, notes: cur.notes || {}, custom: cur.custom || [], modal: fresh ? "intro" : null };
+  var snap = this.readHash();
+  if (snap) { patch.snap = snap; patch.modal = "report"; }
+  this.setState(patch);
+};
+P.switchTo = function (id) {
+  this.saveActive();
+  var p = (this.state.projects || []).find(function (q) { return q.id === id; });
+  if (!p) return;
+  this.writeStore(this.state.projects, id);
+  this.setState({ active: id, done: p.done || {}, notes: p.notes || {}, custom: p.custom || [], sel: 0, selC: null, edit: null, noteOpenFor: null });
+};
+
+/* setup dialog */
+P.openSetup = function (mode) {
+  var p = mode === "edit" ? this.activeProject() : null;
+  var cards = {};
+  if (p && p.cards) p.cards.forEach(function (a) { cards[a] = true; });
+  else if (p) this.fullCards().forEach(function (x) { cards[x.activity] = true; });
+  CORE.forEach(function (a) { cards[a] = true; });
+  this.setState({ modal: "setup", setup: { mode: mode, name: p ? p.name : "", preset: p ? p.preset : null, cards: cards, msg: "", reasons: Object.assign({}, (p && p.reasons) || {}) } });
+};
+P.applyPreset = function (key) {
+  var pr = PRESETS.find(function (x) { return x.key === key; });
+  var cards = {};
+  (pr.cards || this.fullCards().map(function (x) { return x.activity; })).concat(CORE).forEach(function (a) { cards[a] = true; });
+  var st = Object.assign({}, this.state.setup, { preset: key, cards: cards, msg: "" });
+  if (!st.name) st.name = pr.key === "all" ? "General practice" : "";
+  this.setState({ setup: st });
+};
+P.toggleSetupCard = function (a) {
+  if (CORE.indexOf(a) >= 0) return;
+  var cards = Object.assign({}, this.state.setup.cards);
+  if (cards[a]) delete cards[a]; else cards[a] = true;
+  this.setState({ setup: Object.assign({}, this.state.setup, { cards: cards }) });
+};
+P.finishSetup = function () {
+  var st = this.state.setup;
+  var name = (st.name || "").trim();
+  if (!name) { this.setState({ setup: Object.assign({}, st, { msg: "Give the project a name, for example the working title of the paper." }) }); return; }
+  var full = this.fullCards();
+  var picked = full.filter(function (x) { return st.cards[x.activity]; }).map(function (x) { return x.activity; });
+  var cards = picked.length === full.length ? null : picked;
+  if (st.mode === "edit") {
+    var id = this.state.active;
+    this.saveActive();
+    var projects = this.state.projects.map(function (p) { return p.id === id ? Object.assign({}, p, { name: name, preset: st.preset, cards: cards, reasons: st.reasons || {} }) : p; });
+    this.writeStore(projects, id);
+    this.setState({ projects: projects, modal: null, setup: null, sel: 0, selC: null });
+  } else {
+    this.saveActive();
+    var p = { id: this.newId(), name: name, preset: st.preset, cards: cards, reasons: st.reasons || {}, created: Date.now(), done: {}, notes: {}, custom: [] };
+    var list = (this.state.projects || []).concat([p]);
+    this.writeStore(list, p.id);
+    this.setState({ projects: list, active: p.id, done: {}, notes: {}, custom: [], modal: null, setup: null, sel: 0, selC: null, edit: null });
+  }
+};
+P.deleteProject = function () {
+  var id = this.state.active;
+  var list = this.state.projects.filter(function (p) { return p.id !== id; });
+  this.writeStore(list, list.length ? list[0].id : null);
+  if (!list.length) { this.setState({ projects: [], active: null, done: {}, notes: {}, custom: [], modal: "setup", setup: { mode: "new", name: "", preset: null, cards: this.coreCards(), msg: "" } }); return; }
+  var p = list[0];
+  this.setState({ projects: list, active: p.id, done: p.done || {}, notes: p.notes || {}, custom: p.custom || [], modal: null, setup: null, sel: 0, selC: null });
+};
+P.coreCards = function () { var o = {}; CORE.forEach(function (a) { o[a] = true; }); return o; };
+
+/* report */
+P.reportFor = function (proj) {
+  var SEASON = 182 * 24 * 3600 * 1000;
+  var now = Date.now() + (this.state.offset || 0);
+  var full = this.fullCards();
+  var chosen = null;
+  if (proj.cards) { chosen = {}; proj.cards.concat(CORE).forEach(function (a) { chosen[a] = true; }); }
+  var done = proj.done || {}, notes = proj.notes || {};
+  var lv = function (a) { var e = done[a]; return e ? Math.max(0, Math.min(3, Number(e.l) || 0)) : 0; };
+  var fresh = 0, review = 0, pts = 0;
+  var rows = full.filter(function (x) { return !chosen || chosen[x.activity]; }).map(function (x) {
+    var L = lv(x.activity), e = done[x.activity] || {};
+    var stale = L > 0 && now - (e.t || 0) > SEASON;
+    var n = notes[x.activity] || null;
+    var nStale = n && n.done && now - (n.dt || 0) > SEASON;
+    if (L > 0) { if (stale) review++; else { fresh++; pts += L; } }
+    if (n && n.done) { if (nStale) review++; else { fresh++; pts += 1; } }
+    return { id: x.id, activity: x.activity, title: x.title, today: x.today, next: x.next, others: x.others, mech: x.mech, inj: x.inj,
+      level: L, when: L > 0 ? e.t : null, stale: stale, w: e.w || {},
+      alt: n ? { text: n.text, done: !!n.done, when: n.done ? n.dt : n.t, stale: !!nStale } : null };
+  });
+  var custom = (proj.custom || []).map(function (p) {
+    var l = Math.max(0, Math.min(3, Number(p.l) || 0));
+    var stale = l > 0 && now - (p.lt || 0) > SEASON;
+    if (l > 0) { if (stale) review++; else { fresh++; pts += l; } }
+    return { title: p.title, why: p.why, today: p.today, next: p.next, others: p.others, level: l, when: l > 0 ? p.lt : null, stale: stale, w: p.w || {} };
+  });
+  var reasons = proj.reasons || {};
+  var left = chosen ? full.filter(function (x) { return !chosen[x.activity]; }).map(function (x) { return { label: x.id + " " + x.activity, why: (reasons[x.activity] || "").trim() }; }) : [];
+  var names = [[0, "Seed"], [12, "Sprout"], [32, "Pollinator"], [58, "Gardener"], [85, "Keystone"]];
+  var prof = "Seed"; names.forEach(function (q) { if (pts >= q[0]) prof = q[1]; });
+  var pr = PRESETS.find(function (x) { return x.key === proj.preset; });
+  var levels = [0, 0, 0, 0]; rows.forEach(function (r) { levels[r.stale ? 0 : r.level]++; });
+  return { name: proj.name, version: proj.version, preset: pr ? pr.name : "Custom selection", generated: now, rows: rows, custom: custom, left: left,
+    maintained: fresh, review: review, prof: prof, levels: levels, total: full.length };
+};
+function fmtDate(t) { return t ? new Date(t).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) : ""; }
+function tex(s) {
+  return String(s == null ? "" : s).replace(/\\/g, "\\textbackslash{}").replace(/([&%$#_{}])/g, "\\$1")
+    .replace(/~/g, "\\textasciitilde{}").replace(/\^/g, "\\textasciicircum{}");
+}
+P.latexFor = function (r) {
+  var L = [];
+  L.push("% Practice statement generated by: Claus, H. M. (2026). Global impact, for whom?");
+  L.push("% Guidelines for socio-technical NLP practice, version " + VERSION + ".");
+  L.push("% Requires \\usepackage{longtable} in the preamble.");
+  L.push("\\subsection*{Practice statement: " + tex(r.name) + "}");
+  L.push("This self-reported record was generated on " + tex(fmtDate(r.generated)) + " with the guidelines \\emph{Global impact, for whom?} (version " + VERSION + "). " +
+    "Card selection: " + tex(r.preset) + ", " + r.rows.length + " of " + r.total + " cards. " +
+    "Practices maintained: " + r.maintained + "; needing review: " + r.review + ". " +
+    "Levels: 1 = first step, 2 = built into a project, 3 = taken with others. Card numbers are permanent across versions.");
+  L.push("");
+  L.push("\\begin{longtable}{p{0.2\\linewidth}p{0.52\\linewidth}p{0.2\\linewidth}}");
+  L.push("\\hline \\textbf{Card} & \\textbf{Practice} & \\textbf{Status} \\\\ \\hline \\endhead");
+  r.rows.forEach(function (x) {
+    var st = x.level === 0 ? "Not yet recorded" : "Level " + x.level + " of 3" + (x.stale ? " (needs review)" : "") + " \\newline last confirmed " + tex(fmtDate(x.when));
+    if (x.alt) st += " \\newline Alternative" + (x.alt.done ? " adopted" : " recorded") + ": " + tex(x.alt.text);
+    var wd = function (k) { var t = (x.w[k] || "").trim(); return t && x.level >= k ? " \\newline \\emph{What we did:} " + tex(t) : ""; };
+    L.push(tex(x.id + " " + x.activity) + " & \\textit{" + tex(x.title) + "} \\newline 1. " + tex(x.today) + wd(1) + " \\newline 2. " + tex(x.next) + wd(2) + " \\newline 3. " + tex(x.others) + wd(3) + " & " + st + " \\\\ \\hline");
+  });
+  L.push("\\end{longtable}");
+  if (r.custom.length) {
+    L.push("");
+    L.push("\\paragraph{Practices added by the authors.}");
+    L.push("\\begin{itemize}");
+    r.custom.forEach(function (c) {
+      L.push("\\item \\textbf{" + tex(c.title) + "}" + (c.why ? ": " + tex(c.why) : "") + (c.today ? " First step: " + tex(c.today) : "") +
+        " (" + (c.level ? "level " + c.level + " of 3, last confirmed " + tex(fmtDate(c.when)) : "not yet recorded") + ")" +
+        [1, 2, 3].map(function (k) { var t = (c.w[k] || "").trim(); return t && c.level >= k ? " What we did (level " + k + "): " + tex(t) : ""; }).join(""));
+    });
+    L.push("\\end{itemize}");
+  }
+  if (r.left.length) { L.push(""); L.push("\\paragraph{Cards not selected for this project.} " + r.left.map(function (x) { return tex(x.label) + (x.why ? " (" + tex(x.why) + ")" : ""); }).join("; ") + "."); }
+  L.push("");
+  L.push("\\noindent\\emph{This statement is self-reported and is not a certification. A card without recorded practice does not indicate poor practice.}");
+  return L.join("\n");
+};
+
+/* share links: the snapshot travels inside the link and is never stored on a server */
+P.encodeProject = function (proj) {
+  var full = this.fullCards(), idx = {};
+  full.forEach(function (x) { idx[x.activity] = x.id; });
+  var k = {}, a = {};
+  Object.keys(proj.done || {}).forEach(function (n) { var e = proj.done[n]; if (idx[n] != null && e && e.l) k[idx[n]] = [e.l, Math.round((e.t || 0) / 1000), e.w || {}]; });
+  Object.keys(proj.notes || {}).forEach(function (n) { var e = proj.notes[n]; if (idx[n] != null && e) a[idx[n]] = [e.text, e.done ? 1 : 0, Math.round(((e.done ? e.dt : e.t) || 0) / 1000)]; });
+  var rs = {};
+  Object.keys(proj.reasons || {}).forEach(function (n) { if (idx[n] != null && proj.reasons[n]) rs[idx[n]] = proj.reasons[n]; });
+  var o = { v: 2, g: VERSION, n: proj.name, r: rs, p: proj.preset, s: Math.round(Date.now() / 1000), c: proj.cards ? proj.cards.map(function (n) { return idx[n]; }).filter(function (i) { return i != null; }) : null, k: k, a: a,
+    u: (proj.custom || []).map(function (c) { return [c.title, c.why || "", c.today || "", c.q || "", c.next || "", c.others || "", c.l || 0, Math.round((c.lt || 0) / 1000), c.w || {}]; }) };
+  var bytes = new TextEncoder().encode(JSON.stringify(o)), bin = "";
+  bytes.forEach(function (b) { bin += String.fromCharCode(b); });
+  return btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+};
+P.decodeProject = function (code) {
+  var b64 = code.replace(/-/g, "+").replace(/_/g, "/");
+  var bin = atob(b64), bytes = new Uint8Array(bin.length);
+  for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  var o = JSON.parse(new TextDecoder().decode(bytes));
+  var full = this.fullCards(), done = {}, notes = {}, reasons = {}, byId = {};
+  full.forEach(function (x) { byId[x.id] = x; });
+  var find = function (key) { return o.v >= 2 ? byId[key] : full[key]; };
+  Object.keys(o.k || {}).forEach(function (i) { var x = find(i), e = o.k[i]; if (x) done[x.activity] = { l: e[0], t: e[1] * 1000, w: e[2] || {} }; });
+  Object.keys(o.a || {}).forEach(function (i) { var x = find(i), e = o.a[i]; if (x) notes[x.activity] = { text: e[0], done: !!e[1], t: e[2] * 1000, dt: e[2] * 1000 }; });
+  Object.keys(o.r || {}).forEach(function (i) { var x = find(i); if (x) reasons[x.activity] = o.r[i]; });
+  return { name: String(o.n || "Shared project"), preset: o.p, shared: o.s * 1000,
+    version: o.g || "0.2", cards: o.c ? o.c.map(function (i) { var x = find(i); return x && x.activity; }).filter(Boolean) : null, done: done, notes: notes, reasons: reasons,
+    custom: (o.u || []).map(function (c) { return { title: c[0], why: c[1], today: c[2], q: c[3], next: c[4], others: c[5], l: c[6], lt: c[7] * 1000, t: Date.now(), w: c[8] || {} }; }) };
+};
+P.readHash = function () {
+  var m = /[#&]view=([A-Za-z0-9_-]+)/.exec(window.location.hash || "");
+  if (!m) return null;
+  try { return this.decodeProject(m[1]); } catch (e) { return null; }
+};
+P.shareLink = function () {
+  this.saveActive();
+  var p = this.activeProject();
+  return window.location.href.split("#")[0] + "#view=" + this.encodeProject(p);
+};
+P.importSnap = function () {
+  var s = this.state.snap;
+  var p = { id: this.newId(), name: s.name + " (shared copy)", preset: s.preset, cards: s.cards, reasons: s.reasons || {}, created: Date.now(), done: s.done, notes: s.notes, custom: s.custom };
+  this.saveActive();
+  var list = (this.state.projects || []).concat([p]);
+  this.writeStore(list, p.id);
+  this.closeSnap();
+  this.setState({ projects: list, active: p.id, done: p.done, notes: p.notes, custom: p.custom, sel: 0, selC: null });
+};
+P.closeSnap = function () {
+  try { history.replaceState(null, "", window.location.href.split("#")[0]); } catch (e) {}
+  var fresh = !(this.state.projects || []).length;
+  this.setState({ snap: null, modal: fresh ? "intro" : null });
+};
+
+
 /* ---------- rendering ---------- */
 var pending = false;
 function scheduleRender() { if (pending) return; pending = true; requestAnimationFrame(function () { pending = false; render(); }); }
@@ -732,8 +1140,12 @@ function check(checked, disabled, fnIdx, label, big) {
   return '<input type="checkbox"' + (checked ? " checked" : "") + (disabled ? " disabled" : "") + ' onchange="__h(' + fnIdx + ')"' + (label ? ' aria-label="' + label + '"' : "") + ' style="' + (big ? "width:22px;height:22px;margin:0;accent-color:#9CB255" : "flex:0 0 auto;width:20px;height:20px;margin:1px 0 0;accent-color:#4B6B23") + ';cursor:pointer">';
 }
 
+function wbox(c, k, dark) {
+  return '<label class="wd' + (dark ? " dark" : "") + '"><span>What did you do? <i>Optional; appears in the practice statement.</i></span><textarea class="inp" rows="2" placeholder="One or two sentences, e.g. what changed in the project" oninput="__in(' + h(c.setW(k)) + ',event)">' + esc(c.w[k] || "") + '</textarea></label>';
+}
 function renderCard(v) {
-  var c = v.cur, ed = v.ed, html = "";
+  var c = v.cur, ed = v.ed, html = "", used = {};
+  var G = function (t) { return gl(t, used); };
   if (c.stale) {
     html += '<div class="banner"><p><b>Review needed.</b> This practice was recorded more than six months ago. Is it still part of your work?</p>' +
       '<button type="button" class="nav green" onclick="__h(' + h(c.renew) + ')">Yes, continuing</button>' +
@@ -751,16 +1163,16 @@ function renderCard(v) {
     document.getElementById("card").innerHTML = html;
     return;
   }
-  html += '<div class="head"><p class="mono small">' + esc(c.id) + ' · ' + esc(c.activity) + '</p><h2>' + esc(c.title) + '</h2><p class="why">' + esc(c.why) + '</p></div>';
-  html += '<div class="today"><p class="mono" style="margin:0;font-size:12px;color:#9CB255">First step</p><p class="todayt">' + esc(c.today) + '</p>';
+  html += '<div class="head"><p class="mono small">' + esc(c.id) + ' · ' + esc(c.activity) + '</p><h2>' + esc(c.title) + '</h2><p class="why">' + G(c.why) + '</p></div>';
+  html += '<div class="today"><p class="mono" style="margin:0;font-size:12px;color:#9CB255">First step</p><p class="todayt">' + G(c.today) + '</p>';
   if (c.locked) {
     html += '<div class="lock"><span>Available once the first step is complete on <b>' + esc(c.lockName) + '</b>. ' + esc(c.lockWhy) + '</span><button type="button" class="nav lime" onclick="__h(' + h(c.goLock) + ')">Go there →</button></div>';
   }
-  html += '<label class="done" style="border-color:' + c.boxBd + ';background:' + c.boxBg + ';color:' + c.boxFg + ';opacity:' + c.op1 + '">' + check(c.c1, c.dis1, h(c.t1), "", true) + esc(c.doneLabel) + '</label></div>';
-  html += '<div class="cols"><div class="c1"><p class="lab">Question for reflection</p><p class="q">' + esc(c.q) + '</p></div>' +
+  html += '<label class="done" style="border-color:' + c.boxBd + ';background:' + c.boxBg + ';color:' + c.boxFg + ';opacity:' + c.op1 + '">' + check(c.c1, c.dis1, h(c.t1), "", true) + esc(c.doneLabel) + '</label>' + (c.c1 ? wbox(c, 1, true) : "") + '</div>';
+  html += '<div class="cols"><div class="c1"><p class="lab">Question for reflection</p><p class="q">' + G(c.q) + '</p></div>' +
     '<div class="c2"><p class="lab" style="margin-bottom:0">Further steps</p>' +
-    '<label class="later" style="opacity:' + c.op2 + '">' + check(c.c2, c.dis2, h(c.t2), "Done in a project") + '<b>Next project</b><span>' + esc(c.next) + '</span></label>' +
-    '<label class="later" style="opacity:' + c.op3 + '">' + check(c.c3, c.dis3, h(c.t3), "Done with others") + '<b>With others</b><span>' + esc(c.others) + '</span></label>' +
+    '<label class="later" style="opacity:' + c.op2 + '">' + check(c.c2, c.dis2, h(c.t2), "Done in a project") + '<b>Next project</b><span>' + G(c.next) + '</span></label>' + (c.c2 ? wbox(c, 2) : "") +
+    '<label class="later" style="opacity:' + c.op3 + '">' + check(c.c3, c.dis3, h(c.t3), "Done with others") + '<b>With others</b><span>' + G(c.others) + '</span></label>' + (c.c3 ? wbox(c, 3) : "") +
     '<p class="hint">' + esc(c.hint) + '</p></div></div>';
   if (c.builtin) {
     html += '<div class="alt"><div class="altrow"><p>If this practice does not fit your context, record the alternative you follow. It counts as a practice in its own right.</p>' +
@@ -773,7 +1185,7 @@ function renderCard(v) {
         '<div class="btns"><button type="button" class="nav dark" onclick="__h(' + h(c.saveNote) + ')">Save</button><a class="nav outline" href="#" onclick="this.href=__mail(\'cur.noteMail\')">Send to the author →</a></div></div>';
     }
     html += '</div>';
-    html += '<div class="foot"><p class="meta">Analysis: <b>' + esc(c.mech) + '</b> · ' + esc(c.inj) + '<br>' +
+    html += '<div class="foot"><p class="meta">Analysis: <b>' + G(c.mech) + '</b> · ' + G(c.inj) + '<br>' +
       '<span class="tags"><span class="mono chip" style="border:1px solid ' + c.eqBd + ';background:' + c.eqBg + ';color:' + c.eqFg + '">EQUATE · ' + esc(c.eqDim) + '</span><span>' + esc(c.eqNote) + '</span></span><br>' +
       '<span class="mono chip" style="border:1px solid ' + c.evBd + ';background:' + c.evBg + ';color:#1D2116;margin:6px 6px 2px 0">' + esc(c.ev) + '</span>Example: ' + esc(c.field) + '</p>' +
       '<button type="button" class="nav dark" onclick="__h(' + h(v.next) + ')">Next: ' + esc(v.nextLabel) + ' →</button></div>';
@@ -823,9 +1235,240 @@ function renderAside(v) {
 function render() {
   HN = [];
   var v = APP.renderVals();
+  renderBar();
   renderNav(v);
   renderCard(v);
   renderAside(v);
+  renderStatement();
+  renderModal();
+}
+
+
+/* ---------- glossary terms ---------- */
+function gl(text, used) {
+  text = String(text == null ? "" : text);
+  var hits = [];
+  GLOSSARY.forEach(function (g, i) {
+    if (used[i]) return;
+    var m = g.re.exec(text);
+    if (m) hits.push([m.index, m.index + m[0].length, i]);
+  });
+  hits.sort(function (a, b) { return a[0] - b[0]; });
+  var out = "", pos = 0;
+  hits.forEach(function (h) {
+    if (h[0] < pos) return;
+    used[h[2]] = true;
+    out += esc(text.slice(pos, h[0])) + '<span class="term" tabindex="0" role="button" aria-haspopup="dialog" data-g="' + h[2] + '">' + esc(text.slice(h[0], h[1])) + '</span>';
+    pos = h[1];
+  });
+  return out + esc(text.slice(pos));
+}
+var tipFor = null, tipPinned = false, tipTimer = null;
+function showTip(el, pin) {
+  var g = GLOSSARY[+el.getAttribute("data-g")], tip = document.getElementById("tip");
+  tip.innerHTML = '<p class="tt">' + esc(g.term) + '</p><p>' + esc(g.def) + '</p>' +
+    (g.src ? '<p class="ts">Source: <a href="' + esc(g.src[1]) + '" target="_blank" rel="noopener noreferrer">' + esc(g.src[0]) + '</a></p>' : '<p class="ts">Term used in these guidelines.</p>');
+  tip.hidden = false;
+  var r = el.getBoundingClientRect(), w = Math.min(320, window.innerWidth - 24);
+  tip.style.width = w + "px";
+  var left = Math.max(12, Math.min(r.left + window.scrollX, window.scrollX + window.innerWidth - w - 12));
+  var top = r.bottom + window.scrollY + 8;
+  if (r.bottom + tip.offsetHeight + 16 > window.innerHeight && r.top > tip.offsetHeight + 16) top = r.top + window.scrollY - tip.offsetHeight - 8;
+  tip.style.left = left + "px"; tip.style.top = top + "px";
+  tipFor = el; tipPinned = !!pin;
+  el.setAttribute("aria-expanded", "true");
+}
+function hideTip() {
+  var tip = document.getElementById("tip");
+  tip.hidden = true;
+  if (tipFor) tipFor.setAttribute("aria-expanded", "false");
+  tipFor = null; tipPinned = false;
+}
+document.addEventListener("mouseover", function (e) {
+  var t = e.target.closest && e.target.closest(".term");
+  if (t) { clearTimeout(tipTimer); if (tipFor !== t && !tipPinned) showTip(t); return; }
+  if (e.target.closest && e.target.closest("#tip")) { clearTimeout(tipTimer); return; }
+  if (tipFor && !tipPinned) { clearTimeout(tipTimer); tipTimer = setTimeout(hideTip, 250); }
+});
+document.addEventListener("click", function (e) {
+  var t = e.target.closest(".term");
+  if (t) { e.preventDefault(); if (tipFor === t && tipPinned) hideTip(); else showTip(t, true); return; }
+  if (!e.target.closest("#tip") && tipFor) hideTip();
+});
+document.addEventListener("focusin", function (e) { var t = e.target.closest && e.target.closest(".term"); if (t) showTip(t); });
+document.addEventListener("keydown", function (e) {
+  var t = e.target.closest && e.target.closest(".term");
+  if (t && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); showTip(t, true); return; }
+  if (e.key === "Escape") {
+    if (tipFor) { var f = tipFor; hideTip(); f.focus(); return; }
+    var S = APP.state;
+    if (S.modal === "report" && S.snap) APP.closeSnap();
+    else if (S.modal && !(S.modal === "intro" && !(S.projects || []).length)) APP.setState({ modal: null });
+  }
+});
+window.addEventListener("resize", function () { if (tipFor) hideTip(); });
+
+function renderGlossary() {
+  var el = document.getElementById("glossary");
+  if (!el) return;
+  el.innerHTML = '<details class="gloss"><summary class="lab" style="margin:0">Glossary (' + GLOSSARY.length + ' terms)</summary><dl>' +
+    GLOSSARY.slice().sort(function (a, b) { return a.term.localeCompare(b.term); }).map(function (g) {
+      return '<div><dt>' + esc(g.term) + '</dt><dd>' + esc(g.def) + (g.src ? ' <a href="' + esc(g.src[1]) + '" target="_blank" rel="noopener noreferrer">' + esc(g.src[0].split(".")[0]) + '</a>' : "") + '</dd></div>';
+    }).join("") + '</dl></details>';
+}
+
+/* ---------- project bar and statement ---------- */
+function presetName(k) { var p = PRESETS.find(function (x) { return x.key === k; }); return p ? p.name : "Custom selection"; }
+function renderBar() {
+  var S = APP.state, el = document.getElementById("pbar");
+  var list = S.projects || [];
+  if (!list.length) { el.innerHTML = '<p class="pinfo">No project yet.</p><button type="button" class="nav dark" onclick="__h(' + h(function () { APP.setState({ modal: "intro" }); }) + ')">Get started</button>'; return; }
+  var p = APP.activeProject() || {};
+  var n = p.cards ? APP.fullCards().filter(function (x) { return p.cards.indexOf(x.activity) >= 0 || CORE.indexOf(x.activity) >= 0; }).length : 35;
+  el.innerHTML = '<label class="psel"><span class="lab" style="margin:0">Project</span><select class="inp" onchange="__h(' + h(function (e) { APP.switchTo(e.target.value); }) + ',event)">' +
+    list.map(function (q) { return '<option value="' + esc(q.id) + '"' + (q.id === S.active ? " selected" : "") + '>' + esc(q.name) + '</option>'; }).join("") + '</select></label>' +
+    '<p class="pinfo">' + n + ' of 35 cards · ' + esc(presetName(p.preset)) + '</p>' +
+    '<div class="pbtns"><button type="button" class="nav ghost" onclick="__h(' + h(function () { APP.openSetup("edit"); }) + ')">Choose cards</button>' +
+    '<button type="button" class="nav ghost" onclick="__h(' + h(function () { APP.openSetup("new"); }) + ')">New project</button>' +
+    '<button type="button" class="nav ghost" onclick="__h(' + h(function () { APP.setState({ modal: "intro" }); }) + ')">How this works</button></div>';
+}
+function renderStatement() {
+  var el = document.getElementById("statement"), p = APP.activeProject();
+  el.innerHTML = '<div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:8px"><p class="lab" style="margin:0">Practice statement</p>' +
+    '<h2 class="sh">' + (p ? esc(p.name) : "Your project") + '</h2>' +
+    '<p class="st">A summary of this project for a paper appendix, a thesis, or a conversation with collaborators and supervisors. It lists each selected card with its three levels, what you have recorded and when, your alternatives and your own practices. It is self-reported and describes practice rather than certifying it.</p></div>' +
+    '<div class="sbtns"><button type="button" class="nav dark"' + (p ? "" : " disabled") + ' onclick="__h(' + h(function () { APP.setState({ modal: "report", latexOpen: false }); }) + ')">Download report</button>' +
+    '<button type="button" class="nav ghost"' + (p ? "" : " disabled") + ' onclick="__h(' + h(function () { APP.setState({ modal: "share", shareUrl: APP.shareLink(), toast: "" }); }) + ')">Share a read-only link</button></div>';
+}
+
+/* ---------- dialogs ---------- */
+var lastModal = null;
+function dlg(inner, label, wide) {
+  return '<div class="ov"><div class="dlg' + (wide ? " wide" : "") + '" role="dialog" aria-modal="true" aria-labelledby="mh">' + inner + '</div></div>';
+}
+function closeBtn() { return '<button type="button" class="x" aria-label="Close" onclick="__h(' + h(function () { APP.setState({ modal: null }); }) + ')">×</button>'; }
+function renderModal() {
+  var S = APP.state, el = document.getElementById("modal"), html = "";
+  var has = (S.projects || []).length > 0;
+  if (S.modal === "intro") {
+    var steps = [
+      ["Set up a project", "Choose a preset or pick the cards that fit your current work. Cards can be added or removed as the project changes."],
+      ["Work through a card", "Each card describes a problem and a first step. Tick it once the step is part of your practice; the project-level and field-level steps then open."],
+      ["Adapt it", "If a practice does not fit your context, record the alternative you follow, or add a practice of your own. Underlined terms show a short definition."],
+      ["Keep it current", "Ticks fade after six months unless you confirm them, and the meadow shows what is maintained. Download a practice statement for an appendix, or share a read-only link."]
+    ];
+    html = dlg((has ? closeBtn() : "") + '<p class="lab" style="margin:0">How this works</p><h2 id="mh" class="mh">Practices for a project, not a score</h2>' +
+      '<ol class="steps">' + steps.map(function (s, i) { return '<li><span class="sn">' + (i + 1) + '</span><div><b>' + s[0] + '</b><p>' + s[1] + '</p></div></li>'; }).join("") + '</ol>' +
+      '<p class="mnote">Everything stays in this browser. Nothing is collected or tracked.</p>' +
+      '<div class="btns">' + (has
+        ? '<button type="button" class="nav dark" onclick="__h(' + h(function () { APP.setState({ modal: null }); }) + ')">Back to the guidelines</button><button type="button" class="nav ghost" onclick="__h(' + h(function () { APP.openSetup("new"); }) + ')">Set up a new project</button>'
+        : '<button type="button" class="nav dark" onclick="__h(' + h(function () { APP.openSetup("new"); }) + ')">Set up my first project</button><button type="button" class="nav ghost" onclick="__h(' + h(function () { APP.openSetup("new"); APP.applyPreset("all"); APP.finishSetup(); }) + ')">Skip: show all 35 cards</button>') +
+      '</div>');
+  } else if (S.modal === "setup" && S.setup) {
+    var st = S.setup, full = APP.fullCards();
+    var count = full.filter(function (x) { return st.cards[x.activity]; }).length;
+    var groups = [[1, "Research activities"], [2, "Roles in the field"], [3, "Across all work"]];
+    html = dlg(((has || st.mode === "edit") ? closeBtn() : "") + '<p class="lab" style="margin:0">' + (st.mode === "edit" ? "Edit project" : "New project") + '</p>' +
+      '<h2 id="mh" class="mh">' + (st.mode === "edit" ? "Choose the cards for this project" : "What are you working on?") + '</h2>' +
+      '<label class="fld b">Project name<input class="inp" type="text" value="' + esc(st.name) + '" placeholder="e.g. Working title of the paper" oninput="__in(' + h(function (e) { APP.state.setup.name = e.target.value; }) + ',event)"></label>' +
+      (st.msg ? '<p class="err" role="alert">' + esc(st.msg) + '</p>' : "") +
+      '<p class="lab" style="margin:8px 0 0">Start from a preset</p><div class="presets">' + PRESETS.map(function (p) {
+        return '<button type="button" class="preset" aria-pressed="' + (st.preset === p.key) + '" onclick="__h(' + h(function () { APP.applyPreset(p.key); }) + ')"><b>' + esc(p.name) + '</b><span>' + esc(p.text) + '</span></button>';
+      }).join("") + '</div>' +
+      '<div class="pickhead"><p class="lab" style="margin:0">Cards: ' + count + ' of ' + full.length + ' selected</p><p class="mnote" style="margin:0">Three cards apply to all work and are always included. Cards left out are listed in the practice statement.</p></div>' +
+      '<div class="pickgrid">' + groups.map(function (g) {
+        return '<fieldset><legend class="lab">' + g[1] + '</legend>' + full.filter(function (x) { return x.part === g[0]; }).map(function (x) {
+          var core = CORE.indexOf(x.activity) >= 0;
+          return '<label class="pc' + (core ? " core" : "") + '"><input type="checkbox"' + (st.cards[x.activity] ? " checked" : "") + (core ? " disabled" : "") + ' onchange="__h(' + h(function () { APP.toggleSetupCard(x.activity); }) + ')"><span class="mono">' + x.id + '</span>' + esc(x.activity) + (core ? ' <em>always</em>' : "") + '</label>';
+        }).join("") + '</fieldset>';
+      }).join("") + '</div>' + reasonsBox(st, full) +
+      '<div class="btns"><button type="button" class="nav dark" onclick="__h(' + h(function () { APP.finishSetup(); }) + ')">' + (st.mode === "edit" ? "Save changes" : "Start project") + '</button>' +
+      ((has || st.mode === "edit") ? '<button type="button" class="nav ghost" onclick="__h(' + h(function () { APP.setState({ modal: null }); }) + ')">Cancel</button>' : '<button type="button" class="nav ghost" onclick="__h(' + h(function () { APP.setState({ modal: "intro" }); }) + ')">Back</button>') +
+      (st.mode === "edit" && (S.projects || []).length ? '<button type="button" class="nav ghost warn" style="margin-left:auto" onclick="__h(' + h(function () { if (window.confirm("Delete the project “" + (APP.activeProject() || {}).name + "” and everything recorded in it? This cannot be undone.")) APP.deleteProject(); }) + ')">Delete project</button>' : "") +
+      '</div>', "", true);
+  } else if (S.modal === "share") {
+    html = dlg(closeBtn() + '<p class="lab" style="margin:0">Share</p><h2 id="mh" class="mh">A read-only link to this project</h2>' +
+      '<p class="st">The link contains a copy of the project as it is now, so nothing is stored on a server. Anyone with the link can view the practice statement and save their own copy; they cannot change yours. The link does not update: send a new one after changes.</p><p class="warn">The link includes everything recorded in this project, including notes and alternatives. Check that they contain no personal details or information a community partner has not agreed to share, and remember that the link is only as private as the place you paste it.</p>' +
+      '<label class="fld b">Link<input class="inp" id="shareurl" type="text" readonly value="' + esc(S.shareUrl || "") + '" onclick="this.select()"></label>' +
+      '<div class="btns"><button type="button" class="nav dark" onclick="__h(' + h(function () { copyText(S.shareUrl, "Link copied."); }) + ')">Copy link</button>' +
+      '<a class="nav ghost" href="' + esc(APP.mail("Practice statement: " + ((APP.activeProject() || {}).name || ""), "Here is a read-only view of how this project engages with the guidelines:\n\n" + (S.shareUrl || "") + "\n")).replace(/mailto:[^?]*/, "mailto:") + '">Send by email</a></div>' +
+      (S.toast ? '<p class="toast" role="status">' + esc(S.toast) + '</p>' : ""));
+  } else if (S.modal === "report") {
+    var snap = S.snap, proj = snap || (APP.saveActive(), APP.activeProject());
+    if (proj) {
+      var r = APP.reportFor(proj);
+      var top = snap
+        ? '<div class="snapbar noprint"><p><b>Shared snapshot, read-only.</b> Shared on ' + esc(fmtDate(snap.shared)) + '. Saving a copy adds it to your projects in this browser.</p><button type="button" class="nav green" onclick="__h(' + h(function () { APP.importSnap(); }) + ')">Save a copy</button><button type="button" class="nav ghost" onclick="__h(' + h(function () { APP.closeSnap(); }) + ')">Open the guidelines</button></div>'
+        : '<div class="snapbar noprint"><p>Print or save as PDF for an appendix, or copy the LaTeX version into your paper.</p>' +
+          '<button type="button" class="nav dark" onclick="__h(' + h(function () { window.print(); }) + ')">Print / save as PDF</button>' +
+          '<button type="button" class="nav ghost" onclick="__h(' + h(function () { copyText(APP.latexFor(r), "LaTeX copied."); }) + ')">Copy LaTeX</button>' +
+          '<button type="button" class="nav ghost" onclick="__h(' + h(function () { download(slug(r.name) + "-practice-statement.tex", APP.latexFor(r)); }) + ')">Download .tex</button>' +
+          (S.toast ? '<p class="toast" role="status" style="flex-basis:100%">' + esc(S.toast) + '</p>' : "") + '</div>';
+      html = dlg((snap ? "" : closeBtn()) + top + reportHTML(r), "", true);
+    }
+  }
+  el.innerHTML = html;
+  document.body.classList.toggle("modal-open", !!html);
+  if (html && lastModal !== S.modal) { var hd = document.getElementById("mh"); if (hd) { hd.setAttribute("tabindex", "-1"); hd.focus(); } }
+  lastModal = html ? S.modal : null;
+}
+function reasonsBox(st, full) {
+  var out = full.filter(function (x) { return !st.cards[x.activity]; });
+  if (!out.length) return "";
+  var filled = out.filter(function (x) { return (st.reasons || {})[x.activity]; }).length;
+  return '<details class="whybox"' + (st.reasonsOpen ? " open" : "") + ' ontoggle="APP.state.setup && (APP.state.setup.reasonsOpen = this.open)"><summary>Why were cards left out? <span>Optional · ' + filled + ' of ' + out.length + ' explained · listed in the practice statement</span></summary><div class="whylist">' +
+    out.map(function (x) {
+      return '<label class="fld"><span><span class="mono" style="font-size:10px;color:#4B6B23">' + x.id + '</span> ' + esc(x.activity) + '</span><input class="inp" type="text" placeholder="e.g. No data collection in this project" value="' + esc((st.reasons || {})[x.activity] || "") + '" oninput="__in(' + h(function (e) { APP.state.setup.reasons = APP.state.setup.reasons || {}; APP.state.setup.reasons[x.activity] = e.target.value; }) + ',event)"></label>';
+    }).join("") + '</div></details>';
+}
+function reportHTML(r) {
+  var lvl = function (x) {
+    if (!x.level) return '<span class="rs none">Not yet recorded</span>';
+    return '<span class="rs' + (x.stale ? " stale" : "") + '">Level ' + x.level + ' of 3' + (x.stale ? ", needs review" : "") + '</span><br><span class="rd">last confirmed ' + esc(fmtDate(x.when)) + '</span>';
+  };
+  var steps = function (x) {
+    var w = x.w || {};
+    var li = function (k, label, text) {
+      var note = x.level >= k && (w[k] || "").trim() ? '<span class="rw"><b>What we did:</b> ' + esc(w[k].trim()) + '</span>' : "";
+      return '<li' + (x.level >= k ? ' class="y"' : "") + '><b>' + label + '.</b> ' + esc(text) + note + '</li>';
+    };
+    return '<ol class="crit">' + li(1, "First step", x.today) + li(2, "Next project", x.next) + li(3, "With others", x.others) + '</ol>';
+  };
+  var html = '<article class="rep"><p class="lab" style="margin:0">Practice statement</p><h2 id="mh" class="mh">' + esc(r.name) + '</h2>' +
+    '<p class="rmeta">Generated ' + esc(fmtDate(r.generated)) + ' · <i>Global impact, for whom? Guidelines for socio-technical NLP practice</i>, version ' + esc(r.version || VERSION) + ' · Self-reported</p>' +
+    '<div class="rstats"><div><b>' + r.rows.length + '</b><span>of ' + r.total + ' cards selected<br>' + esc(r.preset) + '</span></div><div><b>' + r.maintained + '</b><span>practices maintained</span></div><div><b>' + r.review + '</b><span>need review</span></div><div><b>' + esc(r.prof) + '</b><span>current profile</span></div></div>' +
+    '<p class="rnote">Each card has three levels: a first step, a step built into a project, and a step taken with others. Recorded practices lapse after six months unless they are confirmed. Ticked levels are marked ✓.</p>' +
+    '<table class="rtab"><thead><tr><th>Card</th><th>Practice and criteria</th><th>Status</th></tr></thead><tbody>' +
+    r.rows.map(function (x) {
+      return '<tr><td><span class="mono">' + x.id + '</span><br>' + esc(x.activity) + '</td><td><b class="rt">' + esc(x.title) + '</b>' + steps(x) +
+        (x.alt ? '<p class="ralt"><b>Alternative ' + (x.alt.done ? "adopted" : "recorded") + ':</b> ' + esc(x.alt.text) + '</p>' : "") + '</td><td>' + lvl(x) + '</td></tr>';
+    }).join("") + '</tbody></table>';
+  if (r.custom.length) {
+    html += '<h3 class="rh">Practices added for this project</h3><table class="rtab"><tbody>' + r.custom.map(function (c) {
+      return '<tr><td><b class="rt">' + esc(c.title) + '</b>' + (c.why ? '<p class="ralt">' + esc(c.why) + '</p>' : "") + steps({ today: c.today || "—", next: c.next || "—", others: c.others || "—", level: c.level, w: c.w }) + '</td><td>' + lvl(c) + '</td></tr>';
+    }).join("") + '</tbody></table>';
+  }
+  if (r.left.length) html += '<h3 class="rh">Cards not selected for this project</h3><ul class="rleft">' + r.left.map(function (x) { return '<li>' + esc(x.label) + (x.why ? ': <i>' + esc(x.why) + '</i>' : "") + '</li>'; }).join("") + '</ul>';
+  html += '<p class="rdis">This statement is self-reported and is not a certification. A card without recorded practice does not indicate poor practice, and the statement should not be required as a condition of review, examination or funding.</p>';
+  html += '<p class="rcite">Cite the guidelines as: Claus, H. M. (2026). <i>Global impact, for whom? Guidelines for socio-technical NLP practice</i>. Version ' + VERSION + '. hannahmclaus.com/guidelines</p></article>';
+  return html;
+}
+function slug(s) { return String(s || "project").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "project"; }
+function download(name, text) {
+  var a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([text], { type: "text/plain;charset=utf-8" }));
+  a.download = name; document.body.appendChild(a); a.click();
+  setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+}
+function copyText(text, msg) {
+  var done = function () { APP.setState({ toast: msg }); setTimeout(function () { APP.setState({ toast: "" }); }, 2500); };
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+  function fallback() {
+    var t = document.createElement("textarea"); t.value = text; t.style.position = "fixed"; t.style.opacity = "0";
+    document.body.appendChild(t); t.select();
+    try { document.execCommand("copy"); done(); } catch (e) { APP.setState({ toast: "Copy failed: select the text and copy it manually." }); }
+    t.remove();
+  }
 }
 
 /* feedback links read the comment box at click time */
@@ -845,6 +1488,14 @@ document.getElementById("nav").addEventListener("click", function (e) {
   setTimeout(function () { document.getElementById("card").scrollIntoView({ behavior: "smooth", block: "start" }); }, 60);
 });
 
+/* opening a second shared link in the same tab */
+window.addEventListener("hashchange", function () {
+  var snap = APP.readHash();
+  if (snap) APP.setState({ snap: snap, modal: "report" });
+});
+
+
+renderGlossary();
 </script>
 </body>
 </html>
